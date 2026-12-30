@@ -1,0 +1,1553 @@
+{
+  "model": "MONAI/pathology_tumor_detection",
+  "weights_sha256": "5a0d9b9e714e18a90c1f7f7d9c7e47f807c59f9f8c681b84865fae208fcbb4d6",
+  "seed": 42,
+  "requested_tiles_per_slide": 64,
+  "slides": [
+    {
+      "dataset": "CAMELYON16",
+      "slide_id": "test_119",
+      "patient": "test_119",
+      "center": "0",
+      "label": 0,
+      "filename": "test_119.tif",
+      "size": 1030443218,
+      "md5": "e4166d9ad6f2476ea2637b877d7164c5",
+      "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/test_119.tif",
+      "annotation": "",
+      "width": 98816,
+      "height": 199168,
+      "levels": 10,
+      "mpp": null,
+      "objective": null,
+      "sha256": "1b3f831dd6ee257b69a2f4fa692bf432004ea43eb1f4bcf5c850b4123d1f8646",
+      "tiles": 64,
+      "annotation_sha256": null
+    },
+    {
+      "dataset": "CAMELYON16",
+      "slide_id": "test_013",
+      "patient": "test_013",
+      "center": "0",
+      "label": 1,
+      "filename": "test_013.tif",
+      "size": 1212648208,
+      "md5": "4d89e68da4a6c2eab79dd5d7fa4d6c21",
+      "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/test_013.tif",
+      "annotation": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/test_013.xml",
+      "width": 96768,
+      "height": 221184,
+      "levels": 10,
+      "mpp": null,
+      "objective": null,
+      "sha256": "13cb6bf8b7d9f0efeaa7f25e2807decfae0f4ad08e9fcbc8c3f499542f0c6a94",
+      "tiles": 80,
+      "annotation_sha256": "8ac77a06e153e89548eb8a2618d44ea35c081642097e36d0fbdc2c40068959f2"
+    },
+    {
+      "dataset": "CAMELYON16",
+      "slide_id": "test_062",
+      "patient": "test_062",
+      "center": "1",
+      "label": 0,
+      "filename": "test_062.tif",
+      "size": 477513231,
+      "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/test_062.tif",
+      "annotation": "",
+      "width": 135168,
+      "height": 28672,
+      "levels": 10,
+      "mpp": null,
+      "objective": null,
+      "sha256": "1c619c1bf9642a3e8b52ecdf75f0a117d91768d81081b22b040997290613cc63",
+      "tiles": 64,
+      "annotation_sha256": null,
+      "md5": "32fb582cf6d6a4fe05b8af3d3cfffa60"
+    },
+    {
+      "dataset": "CAMELYON16",
+      "slide_id": "test_065",
+      "patient": "test_065",
+      "center": "1",
+      "label": 1,
+      "filename": "test_065.tif",
+      "size": 448272450,
+      "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/test_065.tif",
+      "annotation": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/test_065.xml",
+      "width": 77824,
+      "height": 53760,
+      "levels": 9,
+      "mpp": null,
+      "objective": null,
+      "sha256": "a5335d5a9de6237d2f16f29cdcc1e2dc7d84dc6eaf45af32ea222703a1fd024f",
+      "tiles": 80,
+      "annotation_sha256": "1f56d40b61f8c1443470eb26b1b6de4702aa72f5397143aaac563a9b8de74bbf",
+      "md5": "3669a3b319ed55fe62d5f7a868c24314"
+    },
+    {
+      "dataset": "TCGA-LUAD",
+      "slide_id": "TCGA-55-8204-01Z-00-DX1",
+      "patient": "TCGA-55-8204",
+      "center": "",
+      "label": null,
+      "filename": "TCGA-55-8204-01Z-00-DX1.30ba69f3-53f1-41cc-826c-20dce3cfe86b.svs",
+      "size": 30310157,
+      "url": "https://api.gdc.cancer.gov/data/5566a89d-7e94-4de2-a332-a835a7c08566",
+      "annotation": "",
+      "md5": "63094b28f25192ff710ddb218fc3d526",
+      "width": 42206,
+      "height": 18505,
+      "levels": 3,
+      "mpp": 0.252,
+      "objective": 40.0,
+      "sha256": "9786b97522c7a3558da84b34a0884dc33946dbd5e3a6d9197049a956baff2825",
+      "tiles": 64,
+      "annotation_sha256": null
+    },
+    {
+      "dataset": "TCGA-LUAD",
+      "slide_id": "TCGA-55-8505-01Z-00-DX1",
+      "patient": "TCGA-55-8505",
+      "center": "",
+      "label": null,
+      "filename": "TCGA-55-8505-01Z-00-DX1.D364C30D-BFB8-486B-A0D3-948FF8E90C3E.svs",
+      "size": 37622086,
+      "url": "https://api.gdc.cancer.gov/data/61d58d69-95ea-45b0-ad61-f05339834bdb",
+      "annotation": "",
+      "md5": "67e2cf942861c59996f4eeeaaf7af5f2",
+      "width": 42206,
+      "height": 31690,
+      "levels": 3,
+      "mpp": 0.252,
+      "objective": 40.0,
+      "sha256": "f01710182f611ea513f77b76c980fb9a27e58041d50692950a92000b1d2ac615",
+      "tiles": 64,
+      "annotation_sha256": null
+    },
+    {
+      "dataset": "TCGA-LUAD",
+      "slide_id": "TCGA-99-7458-01Z-00-DX1",
+      "patient": "TCGA-99-7458",
+      "center": "",
+      "label": null,
+      "filename": "TCGA-99-7458-01Z-00-DX1.10ea0b2c-c763-40d1-83a4-3d4ae957fdb0.svs",
+      "size": 49920785,
+      "url": "https://api.gdc.cancer.gov/data/25daa5e5-bf3c-41e6-9b9e-170c18a603fb",
+      "annotation": "",
+      "md5": "ce215442a22597c4bbf7ccaebc314071",
+      "width": 21103,
+      "height": 39885,
+      "levels": 3,
+      "mpp": 0.252,
+      "objective": 40.0,
+      "sha256": "02e84cdaca5e6283ad9168ad11fc22f37aeed13affdcf69e298126d8e3499105",
+      "tiles": 64,
+      "annotation_sha256": null
+    },
+    {
+      "dataset": "TCGA-LUAD",
+      "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+      "patient": "TCGA-55-A48X",
+      "center": "",
+      "label": null,
+      "filename": "TCGA-55-A48X-01Z-00-DX1.A46C6373-8458-4D55-88C3-4C70A05F9F47.svs",
+      "size": 50495298,
+      "url": "https://api.gdc.cancer.gov/data/5f739d40-1c4f-47f4-87d1-4368e8b6b0b9",
+      "annotation": "",
+      "md5": "b35c76f0c5dde1472eedd1cce3144414",
+      "width": 30695,
+      "height": 21707,
+      "levels": 3,
+      "mpp": 0.252,
+      "objective": 40.0,
+      "sha256": "11445342834ca4bf73b673ff4acd8390dfb3f3495773a79a7b713344a9467fb8",
+      "tiles": 64,
+      "annotation_sha256": null
+    },
+    {
+      "dataset": "TCGA-LUAD",
+      "slide_id": "TCGA-55-6987-01Z-00-DX1",
+      "patient": "TCGA-55-6987",
+      "center": "",
+      "label": null,
+      "filename": "TCGA-55-6987-01Z-00-DX1.0c52b721-2209-4818-af8f-b22d37e6e81e.svs",
+      "size": 51536079,
+      "url": "https://api.gdc.cancer.gov/data/3bbf7cf7-a805-450b-aba3-4dd9bcc847c4",
+      "annotation": "",
+      "md5": "68567fbf0323876b5bd56bf821e794e7",
+      "width": 28777,
+      "height": 24731,
+      "levels": 3,
+      "mpp": 0.252,
+      "objective": 40.0,
+      "sha256": "58c03c00407da9a84b30665fda49354028bc5bf6d14bd3e7e6121a449594b5e0",
+      "tiles": 64,
+      "annotation_sha256": null
+    },
+    {
+      "dataset": "TCGA-LUAD",
+      "slide_id": "TCGA-55-8089-01Z-00-DX1",
+      "patient": "TCGA-55-8089",
+      "center": "",
+      "label": null,
+      "filename": "TCGA-55-8089-01Z-00-DX1.da4d99ff-4a7c-45a3-b79c-039c0c9e9712.svs",
+      "size": 55701329,
+      "url": "https://api.gdc.cancer.gov/data/0e64c462-0c17-4e84-bb04-96976f01f62b",
+      "annotation": "",
+      "md5": "7061358165b4de6bb18916271f336691",
+      "width": 19184,
+      "height": 21609,
+      "levels": 3,
+      "mpp": 0.252,
+      "objective": 40.0,
+      "sha256": "f068912f50ed501260566343dd174a32fdde6a6a96308fb98135dd127c6dda82",
+      "tiles": 64,
+      "annotation_sha256": null
+    }
+  ],
+  "pending": [],
+  "runtime": {
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "tifffile": "2026.12.12",
+    "imagecodecs": "2026.11.11",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0"
+  },
+  "datasets": {
+    "CAMELYON16": {
+      "baseline": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.0,
+        "mean_embedding_cosine": 1.0000000053551048,
+        "fraction_delta_gt_0_20": 0.0,
+        "mean_bag_max_range": 0.08794781332835555,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.11607706546783447,
+            "top10_mean": 0.07915570054735456,
+            "bag_max_range": 0.05792402848601341,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.07302667200565338,
+            "top10_mean": 0.03311543193246637,
+            "bag_max_range": 0.05181099474430084,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.311093270778656,
+            "top10_mean": 0.196626002235072,
+            "bag_max_range": 0.12045499682426453,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.13885925710201263,
+            "top10_mean": 0.03900338589612927,
+            "bag_max_range": 0.12160123325884342,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ],
+        "labelled_tiles": 288,
+        "positive_tiles": 32,
+        "tile_accuracy": 0.9930555555555556,
+        "tile_auc": 0.989013671875,
+        "coarse_tumor_tile_dice": 0.967741935483871,
+        "sampled_slide_auc": 0.75
+      },
+      "hematoxylin_low": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.0067201578691173935,
+        "mean_embedding_cosine": 0.9720956876408309,
+        "fraction_delta_gt_0_20": 0.0,
+        "mean_bag_max_range": 0.131020397413522,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.2529217600822449,
+            "top10_mean": 0.0924331114760467,
+            "bag_max_range": 0.20369834825396538,
+            "mean_abs_score_delta": 0.007457720506124588,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.10944227129220963,
+            "top10_mean": 0.04825366634343352,
+            "bag_max_range": 0.08606038056313992,
+            "mean_abs_score_delta": 0.004931434800123924,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.2212456911802292,
+            "top10_mean": 0.15904620821986878,
+            "bag_max_range": 0.08788321912288666,
+            "mean_abs_score_delta": 0.010985789814839109,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.17130011320114136,
+            "top10_mean": 0.05261549353599548,
+            "bag_max_range": 0.14643964171409607,
+            "mean_abs_score_delta": 0.003505686355381954,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ],
+        "labelled_tiles": 288,
+        "positive_tiles": 32,
+        "tile_accuracy": 0.9826388888888888,
+        "tile_auc": 0.9879150390625,
+        "coarse_tumor_tile_dice": 0.9152542372881356,
+        "sampled_slide_auc": 1.0
+      },
+      "hematoxylin_high": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.006346684207058306,
+        "mean_embedding_cosine": 0.9807606348767877,
+        "fraction_delta_gt_0_20": 0.0,
+        "mean_bag_max_range": 0.14031744049862027,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.1652766317129135,
+            "top10_mean": 0.08002668565937451,
+            "bag_max_range": 0.1240743026137352,
+            "mean_abs_score_delta": 0.005165573787934363,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.07719489187002182,
+            "top10_mean": 0.03405710110174758,
+            "bag_max_range": 0.06220231391489506,
+            "mean_abs_score_delta": 0.002042067336754272,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.4028297960758209,
+            "top10_mean": 0.23770262513841903,
+            "bag_max_range": 0.275356724858284,
+            "mean_abs_score_delta": 0.015480821795762267,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.1210792139172554,
+            "top10_mean": 0.0449145965810333,
+            "bag_max_range": 0.09963642060756683,
+            "mean_abs_score_delta": 0.0026982739077823226,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ],
+        "labelled_tiles": 288,
+        "positive_tiles": 32,
+        "tile_accuracy": 0.9895833333333334,
+        "tile_auc": 0.9935302734375,
+        "coarse_tumor_tile_dice": 0.9508196721311475,
+        "sampled_slide_auc": 1.0
+      },
+      "eosin_low": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.005959308535363306,
+        "mean_embedding_cosine": 0.9822139185853302,
+        "fraction_delta_gt_0_20": 0.0,
+        "mean_bag_max_range": 0.07998804841190577,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.14415836334228516,
+            "top10_mean": 0.08206612084593091,
+            "bag_max_range": 0.06460760533809662,
+            "mean_abs_score_delta": 0.004158567126239632,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.07060150802135468,
+            "top10_mean": 0.04407992959022522,
+            "bag_max_range": 0.04925260506570339,
+            "mean_abs_score_delta": 0.0037351126246250033,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.25251305103302,
+            "top10_mean": 0.14300099121672766,
+            "bag_max_range": 0.14944898337125778,
+            "mean_abs_score_delta": 0.012766279686957205,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.08119028806686401,
+            "top10_mean": 0.039600390408720286,
+            "bag_max_range": 0.05664299987256527,
+            "mean_abs_score_delta": 0.003177274703631383,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ],
+        "labelled_tiles": 288,
+        "positive_tiles": 32,
+        "tile_accuracy": 0.9895833333333334,
+        "tile_auc": 0.989990234375,
+        "coarse_tumor_tile_dice": 0.9508196721311475,
+        "sampled_slide_auc": 1.0
+      },
+      "eosin_high": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.004815033287142612,
+        "mean_embedding_cosine": 0.9887367789633572,
+        "fraction_delta_gt_0_20": 0.0,
+        "mean_bag_max_range": 0.11500293854624033,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.12190257757902145,
+            "top10_mean": 0.07321388753397125,
+            "bag_max_range": 0.08146746456623077,
+            "mean_abs_score_delta": 0.0029612524880349156,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.08539527654647827,
+            "top10_mean": 0.03976934083870479,
+            "bag_max_range": 0.060492703691124916,
+            "mean_abs_score_delta": 0.003332323983705976,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.32880690693855286,
+            "top10_mean": 0.20687206195933477,
+            "bag_max_range": 0.11404682695865631,
+            "mean_abs_score_delta": 0.0099468055458658,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.22264525294303894,
+            "top10_mean": 0.05160649825951883,
+            "bag_max_range": 0.20400475896894932,
+            "mean_abs_score_delta": 0.003019751130963755,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ],
+        "labelled_tiles": 288,
+        "positive_tiles": 32,
+        "tile_accuracy": 0.9930555555555556,
+        "tile_auc": 0.99072265625,
+        "coarse_tumor_tile_dice": 0.967741935483871,
+        "sampled_slide_auc": 0.75
+      },
+      "blur": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.013405098639547752,
+        "mean_embedding_cosine": 0.9032386920880526,
+        "fraction_delta_gt_0_20": 0.01171875,
+        "mean_bag_max_range": 0.1985392509959638,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.35488685965538025,
+            "top10_mean": 0.11953748549733843,
+            "bag_max_range": 0.29129499942064285,
+            "mean_abs_score_delta": 0.014240992012616971,
+            "fraction_delta_gt_0_20": 0.015625
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.21506048738956451,
+            "top10_mean": 0.05592308885284832,
+            "bag_max_range": 0.19710721261799335,
+            "mean_abs_score_delta": 0.008118660963827296,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.416543573141098,
+            "top10_mean": 0.24617889310632432,
+            "bag_max_range": 0.2620723396539688,
+            "mean_abs_score_delta": 0.027156367445684282,
+            "fraction_delta_gt_0_20": 0.03125
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.05165456607937813,
+            "top10_mean": 0.016062714558626925,
+            "bag_max_range": 0.04368245229125023,
+            "mean_abs_score_delta": 0.004104374136062461,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ],
+        "labelled_tiles": 288,
+        "positive_tiles": 32,
+        "tile_accuracy": 0.9548611111111112,
+        "tile_auc": 0.9754638671875,
+        "coarse_tumor_tile_dice": 0.7450980392156863,
+        "sampled_slide_auc": 1.0
+      },
+      "half_resolution": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.012569543138137185,
+        "mean_embedding_cosine": 0.9071143639739603,
+        "fraction_delta_gt_0_20": 0.0078125,
+        "mean_bag_max_range": 0.16909818723797798,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.2931183874607086,
+            "top10_mean": 0.11509529181889125,
+            "bag_max_range": 0.21840646862983704,
+            "mean_abs_score_delta": 0.013357690462896699,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.16294141113758087,
+            "top10_mean": 0.045933352783322334,
+            "bag_max_range": 0.14508223719894886,
+            "mean_abs_score_delta": 0.006755054130689331,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.41647547483444214,
+            "top10_mean": 0.23694607189723424,
+            "bag_max_range": 0.2715347558259964,
+            "mean_abs_score_delta": 0.026090031788385204,
+            "fraction_delta_gt_0_20": 0.03125
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.05076777562499046,
+            "top10_mean": 0.01644903900367873,
+            "bag_max_range": 0.04136928729712963,
+            "mean_abs_score_delta": 0.0040753961705775055,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ],
+        "labelled_tiles": 288,
+        "positive_tiles": 32,
+        "tile_accuracy": 0.9548611111111112,
+        "tile_auc": 0.977294921875,
+        "coarse_tumor_tile_dice": 0.7450980392156863,
+        "sampled_slide_auc": 1.0
+      },
+      "jpeg50": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.01126259684539277,
+        "mean_embedding_cosine": 0.9513959407340735,
+        "fraction_delta_gt_0_20": 0.01171875,
+        "mean_bag_max_range": 0.10907212941674516,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.05104660242795944,
+            "top10_mean": 0.026831380224653652,
+            "bag_max_range": 0.03546666353940964,
+            "mean_abs_score_delta": 0.008806519588823392,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.3401215374469757,
+            "top10_mean": 0.057742794609761665,
+            "bag_max_range": 0.3362204513978213,
+            "mean_abs_score_delta": 0.008438776150099692,
+            "fraction_delta_gt_0_20": 0.015625
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.11442951112985611,
+            "top10_mean": 0.0777360126376152,
+            "bag_max_range": 0.055778227746486664,
+            "mean_abs_score_delta": 0.023559921532466888,
+            "fraction_delta_gt_0_20": 0.03125
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.017425348982214928,
+            "top10_mean": 0.011392062929059778,
+            "bag_max_range": 0.008823174983263016,
+            "mean_abs_score_delta": 0.004245170110181107,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ],
+        "labelled_tiles": 288,
+        "positive_tiles": 32,
+        "tile_accuracy": 0.9270833333333334,
+        "tile_auc": 0.9625244140625,
+        "coarse_tumor_tile_dice": 0.5116279069767442,
+        "sampled_slide_auc": 0.5
+      },
+      "double_field": {
+        "tiles": 288,
+        "uniform_tiles": 256,
+        "slides": 4,
+        "mean_abs_score_delta": 0.031227322579698402,
+        "mean_embedding_cosine": 0.7408306868746877,
+        "fraction_delta_gt_0_20": 0.0390625,
+        "mean_bag_max_range": 0.49159677932038903,
+        "slide_scores": [
+          {
+            "slide_id": "test_013",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.3780272305011749,
+            "top10_mean": 0.08890539540776185,
+            "bag_max_range": 0.3653784357011318,
+            "mean_abs_score_delta": 0.016768338043050335,
+            "fraction_delta_gt_0_20": 0.015625
+          },
+          {
+            "slide_id": "test_062",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.7039993405342102,
+            "top10_mean": 0.12230853935969728,
+            "bag_max_range": 0.6845021042972803,
+            "mean_abs_score_delta": 0.01655307872571754,
+            "fraction_delta_gt_0_20": 0.015625
+          },
+          {
+            "slide_id": "test_065",
+            "label": 1,
+            "tile_count": 64,
+            "max_score": 0.8203814625740051,
+            "top10_mean": 0.35680740752390455,
+            "bag_max_range": 0.33232516050338745,
+            "mean_abs_score_delta": 0.07042353710551197,
+            "fraction_delta_gt_0_20": 0.09375
+          },
+          {
+            "slide_id": "test_119",
+            "label": 0,
+            "tile_count": 64,
+            "max_score": 0.6205652356147766,
+            "top10_mean": 0.18172688569341386,
+            "bag_max_range": 0.5841814167797565,
+            "mean_abs_score_delta": 0.021164336444513765,
+            "fraction_delta_gt_0_20": 0.03125
+          }
+        ]
+      }
+    },
+    "TCGA-LUAD": {
+      "baseline": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.0,
+        "mean_embedding_cosine": 1.0000000041909516,
+        "fraction_delta_gt_0_20": 0.0,
+        "mean_bag_max_range": 0.14310125509897867,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9714601635932922,
+            "top10_mean": 0.8175748927252633,
+            "bag_max_range": 0.16076713800430298,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9997593760490417,
+            "top10_mean": 0.9980114272662571,
+            "bag_max_range": 0.0006505250930786133,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9972074627876282,
+            "top10_mean": 0.7099417703492301,
+            "bag_max_range": 0.318476140499115,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9949595928192139,
+            "top10_mean": 0.8761331609317234,
+            "bag_max_range": 0.2350444197654724,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9909896850585938,
+            "top10_mean": 0.9781194414411273,
+            "bag_max_range": 0.02666991949081421,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9982878565788269,
+            "top10_mean": 0.93235673223223,
+            "bag_max_range": 0.11699938774108887,
+            "mean_abs_score_delta": 0.0,
+            "fraction_delta_gt_0_20": 0.0
+          }
+        ]
+      },
+      "hematoxylin_low": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.043579275327469226,
+        "mean_embedding_cosine": 0.9771437634093066,
+        "fraction_delta_gt_0_20": 0.036458333333333336,
+        "mean_bag_max_range": 0.15744996070861816,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9880353808403015,
+            "top10_mean": 0.8335021649088178,
+            "bag_max_range": 0.3279626965522766,
+            "mean_abs_score_delta": 0.038326558695189306,
+            "fraction_delta_gt_0_20": 0.046875
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9998283386230469,
+            "top10_mean": 0.9989501237869263,
+            "bag_max_range": 0.00032973289489746094,
+            "mean_abs_score_delta": 0.05712618436245975,
+            "fraction_delta_gt_0_20": 0.0625
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9945755004882812,
+            "top10_mean": 0.7502553164958954,
+            "bag_max_range": 0.23885947465896606,
+            "mean_abs_score_delta": 0.03282677750758012,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9937942028045654,
+            "top10_mean": 0.8809992671012878,
+            "bag_max_range": 0.2552831768989563,
+            "mean_abs_score_delta": 0.05340271543173003,
+            "fraction_delta_gt_0_20": 0.046875
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9877229928970337,
+            "top10_mean": 0.9700046266828265,
+            "bag_max_range": 0.041981399059295654,
+            "mean_abs_score_delta": 0.03645696964542822,
+            "fraction_delta_gt_0_20": 0.03125
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9991699457168579,
+            "top10_mean": 0.941331514290401,
+            "bag_max_range": 0.0802832841873169,
+            "mean_abs_score_delta": 0.043336446322427946,
+            "fraction_delta_gt_0_20": 0.03125
+          }
+        ]
+      },
+      "hematoxylin_high": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.03599613718851439,
+        "mean_embedding_cosine": 0.9845297465411326,
+        "fraction_delta_gt_0_20": 0.028645833333333332,
+        "mean_bag_max_range": 0.1888410449028015,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.950820803642273,
+            "top10_mean": 0.7774032865251813,
+            "bag_max_range": 0.24838674068450928,
+            "mean_abs_score_delta": 0.04098939055893425,
+            "fraction_delta_gt_0_20": 0.0625
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9996441602706909,
+            "top10_mean": 0.9979394504002163,
+            "bag_max_range": 0.002692699432373047,
+            "mean_abs_score_delta": 0.044230007440546615,
+            "fraction_delta_gt_0_20": 0.046875
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9976772665977478,
+            "top10_mean": 0.6634078025817871,
+            "bag_max_range": 0.4450759291648865,
+            "mean_abs_score_delta": 0.024308127565745963,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9933844208717346,
+            "top10_mean": 0.8401698384966169,
+            "bag_max_range": 0.2499372959136963,
+            "mean_abs_score_delta": 0.041500070999973104,
+            "fraction_delta_gt_0_20": 0.015625
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.995598554611206,
+            "top10_mean": 0.9803655573299953,
+            "bag_max_range": 0.021827518939971924,
+            "mean_abs_score_delta": 0.021104903829836985,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9968312382698059,
+            "top10_mean": 0.9227794068200248,
+            "bag_max_range": 0.16512608528137207,
+            "mean_abs_score_delta": 0.043844322736049435,
+            "fraction_delta_gt_0_20": 0.046875
+          }
+        ]
+      },
+      "eosin_low": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.04069852112744835,
+        "mean_embedding_cosine": 0.981870291599383,
+        "fraction_delta_gt_0_20": 0.041666666666666664,
+        "mean_bag_max_range": 0.18741083145141602,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9326699376106262,
+            "top10_mean": 0.7358802131244114,
+            "bag_max_range": 0.367866575717926,
+            "mean_abs_score_delta": 0.06299698650309438,
+            "fraction_delta_gt_0_20": 0.09375
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9995169639587402,
+            "top10_mean": 0.9952174254826137,
+            "bag_max_range": 0.0038114190101623535,
+            "mean_abs_score_delta": 0.042063372273787536,
+            "fraction_delta_gt_0_20": 0.03125
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9952391386032104,
+            "top10_mean": 0.6548843511513301,
+            "bag_max_range": 0.3700663447380066,
+            "mean_abs_score_delta": 0.023246322365594096,
+            "fraction_delta_gt_0_20": 0.015625
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9914942979812622,
+            "top10_mean": 0.8398403525352478,
+            "bag_max_range": 0.2188565731048584,
+            "mean_abs_score_delta": 0.04330028823278553,
+            "fraction_delta_gt_0_20": 0.03125
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9959022402763367,
+            "top10_mean": 0.979769732270922,
+            "bag_max_range": 0.020985901355743408,
+            "mean_abs_score_delta": 0.03088049193866027,
+            "fraction_delta_gt_0_20": 0.046875
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9977694749832153,
+            "top10_mean": 0.9044911350522723,
+            "bag_max_range": 0.14287817478179932,
+            "mean_abs_score_delta": 0.04170366545076831,
+            "fraction_delta_gt_0_20": 0.03125
+          }
+        ]
+      },
+      "eosin_high": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.030700726210075874,
+        "mean_embedding_cosine": 0.988894266076386,
+        "fraction_delta_gt_0_20": 0.005208333333333333,
+        "mean_bag_max_range": 0.12228451172510783,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9845203757286072,
+            "top10_mean": 0.8687254190444946,
+            "bag_max_range": 0.1384434700012207,
+            "mean_abs_score_delta": 0.03231950314966525,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9997796416282654,
+            "top10_mean": 0.9989438908440726,
+            "bag_max_range": 0.0005108118057250977,
+            "mean_abs_score_delta": 0.0362617345090257,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9982525706291199,
+            "top10_mean": 0.7461741779531751,
+            "bag_max_range": 0.27476322650909424,
+            "mean_abs_score_delta": 0.017072766404453432,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9952341914176941,
+            "top10_mean": 0.8838758042880467,
+            "bag_max_range": 0.24022012948989868,
+            "mean_abs_score_delta": 0.03571065387404815,
+            "fraction_delta_gt_0_20": 0.0
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9880055785179138,
+            "top10_mean": 0.9787267020770481,
+            "bag_max_range": 0.017414510250091553,
+            "mean_abs_score_delta": 0.029855959195515425,
+            "fraction_delta_gt_0_20": 0.015625
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9985390901565552,
+            "top10_mean": 0.9437466519219535,
+            "bag_max_range": 0.0623549222946167,
+            "mean_abs_score_delta": 0.032983740127747296,
+            "fraction_delta_gt_0_20": 0.015625
+          }
+        ]
+      },
+      "blur": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.1352739667613605,
+        "mean_embedding_cosine": 0.8530624920191864,
+        "fraction_delta_gt_0_20": 0.23697916666666666,
+        "mean_bag_max_range": 0.1988230695327123,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.5928534269332886,
+            "top10_mean": 0.4917884979929243,
+            "bag_max_range": 0.1103191077709198,
+            "mean_abs_score_delta": 0.1512221483817484,
+            "fraction_delta_gt_0_20": 0.25
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9989607334136963,
+            "top10_mean": 0.9652482441493443,
+            "bag_max_range": 0.046581387519836426,
+            "mean_abs_score_delta": 0.15412077597011375,
+            "fraction_delta_gt_0_20": 0.28125
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.8984571695327759,
+            "top10_mean": 0.5620613992214203,
+            "bag_max_range": 0.4853522777557373,
+            "mean_abs_score_delta": 0.06516764171828981,
+            "fraction_delta_gt_0_20": 0.078125
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.6097906231880188,
+            "top10_mean": 0.4742269686290196,
+            "bag_max_range": 0.19089031219482422,
+            "mean_abs_score_delta": 0.17670358224313532,
+            "fraction_delta_gt_0_20": 0.296875
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9591361880302429,
+            "top10_mean": 0.7732101338250297,
+            "bag_max_range": 0.287270188331604,
+            "mean_abs_score_delta": 0.15571291701871814,
+            "fraction_delta_gt_0_20": 0.34375
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9371431469917297,
+            "top10_mean": 0.8472302811486381,
+            "bag_max_range": 0.07252514362335205,
+            "mean_abs_score_delta": 0.10871673523615755,
+            "fraction_delta_gt_0_20": 0.171875
+          }
+        ]
+      },
+      "half_resolution": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.13340986886464634,
+        "mean_embedding_cosine": 0.8570642926109334,
+        "fraction_delta_gt_0_20": 0.23697916666666666,
+        "mean_bag_max_range": 0.18877348800500235,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.5494186282157898,
+            "top10_mean": 0.46268107635634287,
+            "bag_max_range": 0.10678255558013916,
+            "mean_abs_score_delta": 0.14906542131393508,
+            "fraction_delta_gt_0_20": 0.234375
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9992544054985046,
+            "top10_mean": 0.9690881882395063,
+            "bag_max_range": 0.03895378112792969,
+            "mean_abs_score_delta": 0.15154934016118204,
+            "fraction_delta_gt_0_20": 0.296875
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.904871940612793,
+            "top10_mean": 0.5693831401211875,
+            "bag_max_range": 0.4286998212337494,
+            "mean_abs_score_delta": 0.0658150912822748,
+            "fraction_delta_gt_0_20": 0.09375
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.5805864334106445,
+            "top10_mean": 0.4529269422803606,
+            "bag_max_range": 0.19422316551208496,
+            "mean_abs_score_delta": 0.1773478955401515,
+            "fraction_delta_gt_0_20": 0.28125
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.966659665107727,
+            "top10_mean": 0.7958535211426871,
+            "bag_max_range": 0.27084362506866455,
+            "mean_abs_score_delta": 0.15143050398137348,
+            "fraction_delta_gt_0_20": 0.34375
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9354299306869507,
+            "top10_mean": 0.847992581980569,
+            "bag_max_range": 0.09313797950744629,
+            "mean_abs_score_delta": 0.10525096090896113,
+            "fraction_delta_gt_0_20": 0.171875
+          }
+        ]
+      },
+      "jpeg50": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.19578906020370823,
+        "mean_embedding_cosine": 0.904922638554126,
+        "fraction_delta_gt_0_20": 0.3177083333333333,
+        "mean_bag_max_range": 0.3931105161706607,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.2647310793399811,
+            "top10_mean": 0.12001887283154897,
+            "bag_max_range": 0.2039344571530819,
+            "mean_abs_score_delta": 0.18992530911100403,
+            "fraction_delta_gt_0_20": 0.3125
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9883314967155457,
+            "top10_mean": 0.6104873376233237,
+            "bag_max_range": 0.6869348287582397,
+            "mean_abs_score_delta": 0.3152057026143211,
+            "fraction_delta_gt_0_20": 0.484375
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.5505220293998718,
+            "top10_mean": 0.2506819154535021,
+            "bag_max_range": 0.4895619787275791,
+            "mean_abs_score_delta": 0.09679642619494189,
+            "fraction_delta_gt_0_20": 0.15625
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.6521297097206116,
+            "top10_mean": 0.31550193045820507,
+            "bag_max_range": 0.38610348105430603,
+            "mean_abs_score_delta": 0.20392297654598224,
+            "fraction_delta_gt_0_20": 0.34375
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9595584869384766,
+            "top10_mean": 0.7342419028282166,
+            "bag_max_range": 0.409395694732666,
+            "mean_abs_score_delta": 0.16558447878827565,
+            "fraction_delta_gt_0_20": 0.3125
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.37435317039489746,
+            "top10_mean": 0.3150076184953962,
+            "bag_max_range": 0.18273265659809113,
+            "mean_abs_score_delta": 0.20329946796772447,
+            "fraction_delta_gt_0_20": 0.296875
+          }
+        ]
+      },
+      "double_field": {
+        "tiles": 384,
+        "uniform_tiles": 384,
+        "slides": 6,
+        "mean_abs_score_delta": 0.2125654909906037,
+        "mean_embedding_cosine": 0.7759110044377545,
+        "fraction_delta_gt_0_20": 0.3307291666666667,
+        "mean_bag_max_range": 0.2806728221476078,
+        "slide_scores": [
+          {
+            "slide_id": "TCGA-55-6987-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.13698427379131317,
+            "top10_mean": 0.09001567321164268,
+            "bag_max_range": 0.07351577281951904,
+            "mean_abs_score_delta": 0.1998535374868311,
+            "fraction_delta_gt_0_20": 0.3125
+          },
+          {
+            "slide_id": "TCGA-55-8089-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9808823466300964,
+            "top10_mean": 0.5492826785360064,
+            "bag_max_range": 0.47035056352615356,
+            "mean_abs_score_delta": 0.3291534895298014,
+            "fraction_delta_gt_0_20": 0.5
+          },
+          {
+            "slide_id": "TCGA-55-8204-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.4764539301395416,
+            "top10_mean": 0.1428436700786863,
+            "bag_max_range": 0.41472627967596054,
+            "mean_abs_score_delta": 0.10743799558031242,
+            "fraction_delta_gt_0_20": 0.1875
+          },
+          {
+            "slide_id": "TCGA-55-8505-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.8047230839729309,
+            "top10_mean": 0.5659363908427102,
+            "bag_max_range": 0.3353125751018524,
+            "mean_abs_score_delta": 0.2231179594382411,
+            "fraction_delta_gt_0_20": 0.359375
+          },
+          {
+            "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.9906891584396362,
+            "top10_mean": 0.8666502918515887,
+            "bag_max_range": 0.26962482929229736,
+            "mean_abs_score_delta": 0.18856233404858358,
+            "fraction_delta_gt_0_20": 0.3125
+          },
+          {
+            "slide_id": "TCGA-99-7458-01Z-00-DX1",
+            "label": null,
+            "tile_count": 64,
+            "max_score": 0.30098527669906616,
+            "top10_mean": 0.22229227210794175,
+            "bag_max_range": 0.12050691246986389,
+            "mean_abs_score_delta": 0.2272676298598526,
+            "fraction_delta_gt_0_20": 0.3125
+          }
+        ]
+      }
+    }
+  },
+  "failure_examples": [
+    {
+      "slide_id": "test_119",
+      "condition": "double_field",
+      "delta": 0.5812878496944904,
+      "file": "test_119\\failure_1.png"
+    },
+    {
+      "slide_id": "test_119",
+      "condition": "double_field",
+      "delta": 0.36083460319787264,
+      "file": "test_119\\failure_2.png"
+    },
+    {
+      "slide_id": "test_119",
+      "condition": "jpeg50",
+      "delta": 0.12171776220202446,
+      "file": "test_119\\failure_3.png"
+    },
+    {
+      "slide_id": "test_013",
+      "condition": "double_field",
+      "delta": 0.9936966355890036,
+      "file": "test_013\\failure_1.png"
+    },
+    {
+      "slide_id": "test_013",
+      "condition": "double_field",
+      "delta": 0.9933327846229076,
+      "file": "test_013\\failure_2.png"
+    },
+    {
+      "slide_id": "test_013",
+      "condition": "double_field",
+      "delta": 0.9932556808926165,
+      "file": "test_013\\failure_3.png"
+    },
+    {
+      "slide_id": "test_062",
+      "condition": "double_field",
+      "delta": 0.6959344809874892,
+      "file": "test_062\\failure_1.png"
+    },
+    {
+      "slide_id": "test_062",
+      "condition": "jpeg50",
+      "delta": 0.2950616367161274,
+      "file": "test_062\\failure_2.png"
+    },
+    {
+      "slide_id": "test_062",
+      "condition": "blur",
+      "delta": 0.1700005866587162,
+      "file": "test_062\\failure_3.png"
+    },
+    {
+      "slide_id": "test_065",
+      "condition": "double_field",
+      "delta": 0.9882759591564536,
+      "file": "test_065\\failure_1.png"
+    },
+    {
+      "slide_id": "test_065",
+      "condition": "double_field",
+      "delta": 0.9850110774859786,
+      "file": "test_065\\failure_2.png"
+    },
+    {
+      "slide_id": "test_065",
+      "condition": "double_field",
+      "delta": 0.9843796165660024,
+      "file": "test_065\\failure_3.png"
+    },
+    {
+      "slide_id": "TCGA-55-8204-01Z-00-DX1",
+      "condition": "jpeg50",
+      "delta": 0.8836020603775978,
+      "file": "TCGA-55-8204-01Z-00-DX1\\failure_1.png"
+    },
+    {
+      "slide_id": "TCGA-55-8204-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.8648904487490654,
+      "file": "TCGA-55-8204-01Z-00-DX1\\failure_2.png"
+    },
+    {
+      "slide_id": "TCGA-55-8204-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.845400607213378,
+      "file": "TCGA-55-8204-01Z-00-DX1\\failure_3.png"
+    },
+    {
+      "slide_id": "TCGA-55-8505-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9848139248788357,
+      "file": "TCGA-55-8505-01Z-00-DX1\\failure_1.png"
+    },
+    {
+      "slide_id": "TCGA-55-8505-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9070690672378987,
+      "file": "TCGA-55-8505-01Z-00-DX1\\failure_2.png"
+    },
+    {
+      "slide_id": "TCGA-55-8505-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.8941079874057323,
+      "file": "TCGA-55-8505-01Z-00-DX1\\failure_3.png"
+    },
+    {
+      "slide_id": "TCGA-99-7458-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9938917984254658,
+      "file": "TCGA-99-7458-01Z-00-DX1\\failure_1.png"
+    },
+    {
+      "slide_id": "TCGA-99-7458-01Z-00-DX1",
+      "condition": "jpeg50",
+      "delta": 0.9281819872558117,
+      "file": "TCGA-99-7458-01Z-00-DX1\\failure_2.png"
+    },
+    {
+      "slide_id": "TCGA-99-7458-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9202231764793396,
+      "file": "TCGA-99-7458-01Z-00-DX1\\failure_3.png"
+    },
+    {
+      "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9039986059069633,
+      "file": "TCGA-55-A48X-01Z-00-DX1\\failure_1.png"
+    },
+    {
+      "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.8558430820703506,
+      "file": "TCGA-55-A48X-01Z-00-DX1\\failure_2.png"
+    },
+    {
+      "slide_id": "TCGA-55-A48X-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.8351587951183319,
+      "file": "TCGA-55-A48X-01Z-00-DX1\\failure_3.png"
+    },
+    {
+      "slide_id": "TCGA-55-6987-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9713245605962584,
+      "file": "TCGA-55-6987-01Z-00-DX1\\failure_1.png"
+    },
+    {
+      "slide_id": "TCGA-55-6987-01Z-00-DX1",
+      "condition": "jpeg50",
+      "delta": 0.9627133198082447,
+      "file": "TCGA-55-6987-01Z-00-DX1\\failure_2.png"
+    },
+    {
+      "slide_id": "TCGA-55-6987-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9530379781499505,
+      "file": "TCGA-55-6987-01Z-00-DX1\\failure_3.png"
+    },
+    {
+      "slide_id": "TCGA-55-8089-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9838334475643933,
+      "file": "TCGA-55-8089-01Z-00-DX1\\failure_1.png"
+    },
+    {
+      "slide_id": "TCGA-55-8089-01Z-00-DX1",
+      "condition": "double_field",
+      "delta": 0.9659403562545776,
+      "file": "TCGA-55-8089-01Z-00-DX1\\failure_2.png"
+    },
+    {
+      "slide_id": "TCGA-55-8089-01Z-00-DX1",
+      "condition": "jpeg50",
+      "delta": 0.9542206041514874,
+      "file": "TCGA-55-8089-01Z-00-DX1\\failure_3.png"
+    }
+  ]
+}
