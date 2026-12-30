@@ -7,7 +7,9 @@ Reproducible paired stress test for two distinct digital pathology tasks. Uses f
 | Colorectal tissue classification | PathMNIST, official 7,180-image test partition | MedMNIST reference ResNet-18 (28px, published replicate 1) | Accuracy |
 | Nuclei instance segmentation | NuInsSeg, 665 H&E patches from 31 organs | StarDist 2D_versatile_he | Panoptic quality |
 
-## Setup
+## Setup for fresh inference
+
+Use a separate Python 3.11 environment for fresh pathology inference; the repository-root setup is for the chest X-ray and speech studies. To review the archived results instead, [regenerate the HTML report](#archived-measured-evidence) without installing these dependencies.
 
 Python 3.11 and a CPU suffice. GPU is optional for classification. On Windows TensorFlow 2.15 runs on CPU. From this directory (PowerShell):
 
@@ -51,7 +53,7 @@ The full classification command uses the official test set. Set `--limit 900` to
 
 ## Outputs
 
-- `results/classification/summary.json` and `results/segmentation/summary.json`: measured baseline and perturbation metrics, paired deltas, confidence intervals, dependencies, model hashes, and failure indexes.
+- `results/classification_full/summary.json` and `results/segmentation/summary.json`: measured baseline and perturbation metrics, paired deltas, confidence intervals, dependencies, model hashes, and failure indexes.
 - Each run's `cases.csv`: individual paired predictions / segmentation metrics.
 - Up to three failure panels per perturbation, showing original and perturbed pixels and model behavior.
 - `results/report.html`: professional technical report with source links, actual results, failure panels, and limitations. It explicitly marks any unavailable run pending.
@@ -72,8 +74,10 @@ Respect the original input and model licenses when redistributing data or weight
 
 ## Archived measured evidence
 
-The [technical PDF](docs/Cynaps_Digital_Pathology_Robustness_Benchmark.pdf) summarizes the completed run. The outputs directory includes 57,688 paired per-condition rows, summaries, selected failure panels, and the NuInsSeg sample manifest. The setup and run instructions above produce fresh local results. To regenerate the HTML report directly from archived results, run:
+The [technical PDF](docs/Cynaps_Digital_Pathology_Robustness_Benchmark.pdf) summarizes the completed run. The outputs directory includes 57,688 paired per-condition rows, summaries, selected failure panels, and the NuInsSeg sample manifest. The setup and run instructions above produce fresh local results. To regenerate the HTML report directly from archived results, run this command from the `03_digital_pathology/` directory. It uses only the Python standard library; no dependencies, model weights or dataset downloads are needed.
 
-    python report.py --classification outputs/classification_full --segmentation outputs/segmentation --output results/report.html
+```bash
+python report.py --classification outputs/classification_full --segmentation outputs/segmentation --output results/report.html
+```
 
 To regenerate the PDF, install PyMuPDF, then copy the two task output directories into results and run python pdf_report.py.

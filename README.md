@@ -10,9 +10,11 @@ Independent retrospective evaluation of AI models using public multi-reader and 
 | Whole-slide pathology V2 | CAMELYON16 (4 slides), TCGA-LUAD (6 slides) | 672 matched regions; annotated local AUC 0.989 vs independently sampled slide AUC 0.750; TCGA-LUAD scores were more variable under JPEG. | [Read the V2 study](04_whole_slide_pathology/outputs/Cynaps_Whole_Slide_Pathology_V2.pdf) |
 | MIL and pathology foundation V3 | CAMELYON16 (8 train / 8 holdout), TCGA-LUAD (6 external) | Matched ABMIL and CLAM-SB heads on two frozen HistoEncoder variants; CLAM has higher mean AUC, ABMIL lower baseline bag variability in this small cohort. | [Read the V3 study](05_mil_foundation_pathology/outputs/Cynaps_MIL_Foundation_Benchmark_V3.pdf) |
 
-## Setup
+For digital pathology, [regenerate the report from archived results](#3-digital-pathology) without model or dataset downloads, or use its separate Python 3.11 environment for fresh inference.
 
-Use Python 3.11–3.13. The analysis environment was verified with Python 3.13.5.
+## Chest X-ray and speech setup
+
+For studies 1 and 2, use Python 3.11–3.13. The analysis environment was verified with Python 3.13.5.
 
 ```bash
 python -m venv .venv
@@ -20,7 +22,7 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Run commands below from the repository root. Input data and locally generated outputs belong in `data/` and `runs/`, both ignored by Git.
+Run the chest X-ray and speech commands below from the repository root. Input data and locally generated outputs belong in `data/` and `runs/`, both ignored by Git.
 
 ## 1. VinDr-CXR
 
@@ -72,11 +74,25 @@ python 01_vindr_cxr/scripts/generate_cxr_charts.py --out-dir runs/cxr_charts
 
 The included derived speech prediction rows retain reference and ASR transcript text, confidence, expert mean scores and binary age group solely for reproducible statistics from the public dataset. Utterance IDs, speaker IDs and exact ages are removed. Recreated speech plots omit individual example callouts.
 
+## 3. Digital pathology
+
+See the [reproducible pathology benchmark](03_digital_pathology/README.md) for the public datasets, frozen models, paired stress tests, archived measurements and setup instructions. Fresh inference uses a separate Python 3.11 environment; the root requirements above are for studies 1 and 2.
+
+### Regenerate the archived pathology report without model or dataset downloads
+
+From the repository root, run the following command using Python 3.11. The report script uses only the Python standard library, so no dependency installation is needed.
+
+```bash
+python 03_digital_pathology/report.py --classification 03_digital_pathology/outputs/classification_full --segmentation 03_digital_pathology/outputs/segmentation --output 03_digital_pathology/results/report.html
+```
+
+Open `03_digital_pathology/results/report.html` to view both archived task results and their embedded failure panels. The [technical PDF](03_digital_pathology/docs/Cynaps_Digital_Pathology_Robustness_Benchmark.pdf) is also available directly.
+
 ## Verification
 
 The full 15,000-scan reader statistics, calibration/probability drift analysis with archived local predictions, 5,000-clip human-rater statistics, and fair speech scoring all reproduce the committed aggregate values exactly. The 50-image sample IDs and order were also reproduced via seed 42. Both model inference pipelines passed two-sample GPU smoke tests. Fresh full model inference was not rerun for this release.
 
-Run `python verify_results.py` to check the archived speech scoring and plot generation. See [verification details](VERIFICATION.md).
+For studies 1 and 2, run `python verify_results.py` to check the archived speech scoring and plot generation. The separate pathology report command above reads the archived pathology results. See [verification details](VERIFICATION.md).
 
 ## Data rights and citations
 
@@ -84,7 +100,7 @@ Run `python verify_results.py` to check the archived speech scoring and plot gen
 - Zhang et al. (2021), *speechocean762: An Open-Source Non-Native English Speech Corpus for Pronunciation Assessment*, Interspeech. [Paper](https://arxiv.org/abs/2104.01378). [OpenSLR 101](https://www.openslr.org/101/), CC BY 4.0. The released speech-derived scores and text are attributed to the source dataset and have been transformed as described above. No raw audio is included.
 - Model references: [TorchXRayVision](https://github.com/mlmed/torchxrayvision), [Whisper small.en](https://huggingface.co/openai/whisper-small.en).
 
-Both studies are retrospective audits of existing human annotations. Cynaps did not recruit these reviewers. Results describe research baselines on specific datasets and do not establish clinical or production performance.
+The chest X-ray and speech studies are retrospective audits of existing human annotations. Cynaps did not recruit these reviewers. Results describe research baselines on specific datasets and do not establish clinical or production performance.
 
 [Cynaps](https://cynaps.xyz)
 
