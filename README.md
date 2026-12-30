@@ -71,7 +71,7 @@ The included derived speech prediction rows retain reference and ASR transcript 
 
 ## Verification
 
-The full 15,000-scan reader statistics, calibration/probability drift analysis with archived local predictions, 5,000-clip human-rater statistics, and fair speech scoring all reproduce the committed aggregate values exactly. The 50-image sample IDs and order were also reproduced via seed 42. Fresh full model inference was not rerun for this release.
+The full 15,000-scan reader statistics, calibration/probability drift analysis with archived local predictions, 5,000-clip human-rater statistics, and fair speech scoring all reproduce the committed aggregate values exactly. The 50-image sample IDs and order were also reproduced via seed 42. Both model inference pipelines passed two-sample GPU smoke tests. Fresh full model inference was not rerun for this release.
 
 Run `python verify_results.py` to check the archived speech scoring and plot generation. See [verification details](VERIFICATION.md).
 
