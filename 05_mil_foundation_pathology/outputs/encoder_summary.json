@@ -1,0 +1,276 @@
+{
+  "common_slides": [
+    "TCGA-55-6987-01Z-00-DX1",
+    "TCGA-55-8089-01Z-00-DX1",
+    "TCGA-55-8204-01Z-00-DX1",
+    "TCGA-55-8505-01Z-00-DX1",
+    "TCGA-55-A48X-01Z-00-DX1",
+    "TCGA-99-7458-01Z-00-DX1",
+    "test_013",
+    "test_020",
+    "test_046",
+    "test_062",
+    "test_065",
+    "test_108",
+    "test_119",
+    "test_128"
+  ],
+  "conditions": [
+    "baseline",
+    "hematoxylin_high",
+    "eosin_high",
+    "blur",
+    "half_resolution",
+    "jpeg50",
+    "double_field"
+  ],
+  "models": {
+    "small": {
+      "model": "xcit_small_12_p16_224.histoencoder",
+      "weights_sha256": "028ff500e8bfa1f1e71ce32fd055b48e7913b64d2b721ac2f77fec2fb8339a9f",
+      "feature_dim": 384,
+      "datasets": {
+        "CAMELYON16": {
+          "baseline": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 1.0,
+            "p10_cosine": 0.999999888241291,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 1.0000000149011612
+          },
+          "hematoxylin_high": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9859094694256783,
+            "p10_cosine": 0.9766563326120377,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9899646565318108
+          },
+          "eosin_high": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9927934259176254,
+            "p10_cosine": 0.9881820157170296,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9947020038962364
+          },
+          "blur": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9512090012431145,
+            "p10_cosine": 0.9259480610489845,
+            "same_region_top1": 0.990234375,
+            "bag_mean_cosine": 0.9706551879644394
+          },
+          "half_resolution": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.950788326561451,
+            "p10_cosine": 0.9248848855495453,
+            "same_region_top1": 0.98046875,
+            "bag_mean_cosine": 0.9712500348687172
+          },
+          "jpeg50": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9638003632426262,
+            "p10_cosine": 0.9433955773711205,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9800732135772705
+          },
+          "double_field": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.8106332793831825,
+            "p10_cosine": 0.7368385344743729,
+            "same_region_top1": 0.4609375,
+            "bag_mean_cosine": 0.8798625245690346
+          }
+        },
+        "TCGA-LUAD": {
+          "baseline": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 1.0,
+            "p10_cosine": 0.9999998807907104,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 1.0
+          },
+          "hematoxylin_high": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.9844475587209066,
+            "p10_cosine": 0.9771484633286794,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9872820178667704
+          },
+          "eosin_high": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.990321934223175,
+            "p10_cosine": 0.9851052562395731,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9927055239677429
+          },
+          "blur": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.8973123729228973,
+            "p10_cosine": 0.8505735297997793,
+            "same_region_top1": 0.9817708333333334,
+            "bag_mean_cosine": 0.9227821926275889
+          },
+          "half_resolution": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.8954017460346222,
+            "p10_cosine": 0.8488230804602305,
+            "same_region_top1": 0.9869791666666666,
+            "bag_mean_cosine": 0.9209533830483755
+          },
+          "jpeg50": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.8843509753545126,
+            "p10_cosine": 0.8439174791177114,
+            "same_region_top1": 0.984375,
+            "bag_mean_cosine": 0.9092563192049662
+          },
+          "double_field": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.7802949249744415,
+            "p10_cosine": 0.6991737286249796,
+            "same_region_top1": 0.46875,
+            "bag_mean_cosine": 0.8747185369332632
+          }
+        }
+      }
+    },
+    "medium": {
+      "model": "xcit_medium_24_p16_224.histoencoder",
+      "weights_sha256": "f042bf11740737fa38161ad2c027a67bc6688d8f3d2aea2f3c1a2f8fad24f5c1",
+      "feature_dim": 512,
+      "datasets": {
+        "CAMELYON16": {
+          "baseline": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 1.0,
+            "p10_cosine": 0.9999998807907104,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9999999850988388
+          },
+          "hematoxylin_high": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9860179051756859,
+            "p10_cosine": 0.9783717915415764,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9902248904109001
+          },
+          "eosin_high": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9902748465538025,
+            "p10_cosine": 0.983743704855442,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9920498579740524
+          },
+          "blur": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9431935474276543,
+            "p10_cosine": 0.903903640806675,
+            "same_region_top1": 0.98828125,
+            "bag_mean_cosine": 0.966202899813652
+          },
+          "half_resolution": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9505825862288475,
+            "p10_cosine": 0.9173801690340042,
+            "same_region_top1": 0.9921875,
+            "bag_mean_cosine": 0.972572848200798
+          },
+          "jpeg50": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.9599410966038704,
+            "p10_cosine": 0.9340914785861969,
+            "same_region_top1": 0.990234375,
+            "bag_mean_cosine": 0.9750549644231796
+          },
+          "double_field": {
+            "slides": 8,
+            "regions": 512,
+            "mean_cosine": 0.8582266345620155,
+            "p10_cosine": 0.7908695787191391,
+            "same_region_top1": 0.498046875,
+            "bag_mean_cosine": 0.9259924292564392
+          }
+        },
+        "TCGA-LUAD": {
+          "baseline": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 1.0,
+            "p10_cosine": 0.9999999105930328,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 1.0000000198682149
+          },
+          "hematoxylin_high": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.9837105671564738,
+            "p10_cosine": 0.9752254287401835,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9872477253278097
+          },
+          "eosin_high": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.9898593127727509,
+            "p10_cosine": 0.9831590453783671,
+            "same_region_top1": 1.0,
+            "bag_mean_cosine": 0.9925442934036255
+          },
+          "blur": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.8754396239916483,
+            "p10_cosine": 0.8275613685448965,
+            "same_region_top1": 0.9635416666666666,
+            "bag_mean_cosine": 0.9037478864192963
+          },
+          "half_resolution": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.8819302618503571,
+            "p10_cosine": 0.8335000375906626,
+            "same_region_top1": 0.96875,
+            "bag_mean_cosine": 0.9090834756692251
+          },
+          "jpeg50": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.8798838456471761,
+            "p10_cosine": 0.8321483035882314,
+            "same_region_top1": 0.9375,
+            "bag_mean_cosine": 0.8999440173308054
+          },
+          "double_field": {
+            "slides": 6,
+            "regions": 384,
+            "mean_cosine": 0.8133164445559183,
+            "p10_cosine": 0.7484212021032969,
+            "same_region_top1": 0.53125,
+            "bag_mean_cosine": 0.9048255085945129
+          }
+        }
+      }
+    }
+  },
+  "interpretation": "Frozen representation similarity and same-region retrieval within each slide, not diagnostic accuracy; both models are prostate-pretrained HistoEncoder variants."
+}

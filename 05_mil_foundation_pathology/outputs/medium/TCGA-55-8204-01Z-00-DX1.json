@@ -1,0 +1,34 @@
+{
+  "dataset": "TCGA-LUAD",
+  "slide_id": "TCGA-55-8204-01Z-00-DX1",
+  "patient": "TCGA-55-8204",
+  "center": "",
+  "label": null,
+  "filename": "TCGA-55-8204-01Z-00-DX1.30ba69f3-53f1-41cc-826c-20dce3cfe86b.svs",
+  "size": 30310157,
+  "url": "https://api.gdc.cancer.gov/data/5566a89d-7e94-4de2-a332-a835a7c08566",
+  "annotation": "",
+  "md5": "63094b28f25192ff710ddb218fc3d526",
+  "split": "external_unlabelled",
+  "path": "..\\pathology_v2\\inputs\\slides\\TCGA-55-8204-01Z-00-DX1.30ba69f3-53f1-41cc-826c-20dce3cfe86b.svs",
+  "width": 42206,
+  "height": 18505,
+  "levels": 3,
+  "mpp": 0.252,
+  "objective": 40.0,
+  "configuration": {
+    "weights": "f042bf11740737fa38161ad2c027a67bc6688d8f3d2aea2f3c1a2f8fad24f5c1",
+    "seed": 42,
+    "count": 64,
+    "conditions": [
+      "baseline",
+      "hematoxylin_high",
+      "eosin_high",
+      "blur",
+      "half_resolution",
+      "jpeg50",
+      "double_field"
+    ]
+  },
+  "feature_sha256": "5a77dfa1dd827bba8158ad738548e4fd2208ac59803990e84e2b62487908fa74"
+}

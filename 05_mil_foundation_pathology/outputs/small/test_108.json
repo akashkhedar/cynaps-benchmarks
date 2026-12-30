@@ -1,0 +1,42 @@
+{
+  "dataset": "CAMELYON16",
+  "slide_id": "test_108",
+  "patient": "test_108",
+  "center": "0",
+  "label": 1,
+  "lesion_class": "micro",
+  "filename": "test_108.tif",
+  "size": 1321974498,
+  "md5": "75d33abcdc8b6c21c459519834655dee",
+  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/test_108.tif",
+  "annotation": "",
+  "split": "test",
+  "path": "inputs\\slides\\test_108.tif",
+  "width": 97792,
+  "height": 221184,
+  "levels": 10,
+  "mpp": null,
+  "objective": null,
+  "read_method": "HTTP range tiles",
+  "full_md5_verified": false,
+  "object_etag": "\"7e797e16d74e014080c19a545f23fbf5-158\"",
+  "published_md5": "75d33abcdc8b6c21c459519834655dee",
+  "count": 64,
+  "seed": 42,
+  "region_sha256": "21e8f35a5ebdf2363b4e09e2720a583ecd61f2c2afe99d073bf2e4fee0ff3e84",
+  "configuration": {
+    "weights": "028ff500e8bfa1f1e71ce32fd055b48e7913b64d2b721ac2f77fec2fb8339a9f",
+    "seed": 42,
+    "count": 64,
+    "conditions": [
+      "baseline",
+      "hematoxylin_high",
+      "eosin_high",
+      "blur",
+      "half_resolution",
+      "jpeg50",
+      "double_field"
+    ]
+  },
+  "feature_sha256": "aa4d0df9a2ab6e894288568561aa75c7f4138319b23d54b4a64221a2a9c29397"
+}

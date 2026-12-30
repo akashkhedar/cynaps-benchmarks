@@ -1,0 +1,34 @@
+{
+  "dataset": "CAMELYON16",
+  "slide_id": "test_119",
+  "patient": "test_119",
+  "center": "0",
+  "label": 0,
+  "filename": "test_119.tif",
+  "size": 1030443218,
+  "md5": "e4166d9ad6f2476ea2637b877d7164c5",
+  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/test_119.tif",
+  "annotation": "",
+  "split": "test",
+  "path": "..\\pathology_v2\\inputs\\slides\\test_119.tif",
+  "width": 98816,
+  "height": 199168,
+  "levels": 10,
+  "mpp": null,
+  "objective": null,
+  "configuration": {
+    "weights": "028ff500e8bfa1f1e71ce32fd055b48e7913b64d2b721ac2f77fec2fb8339a9f",
+    "seed": 42,
+    "count": 64,
+    "conditions": [
+      "baseline",
+      "hematoxylin_high",
+      "eosin_high",
+      "blur",
+      "half_resolution",
+      "jpeg50",
+      "double_field"
+    ]
+  },
+  "feature_sha256": "1e8ed4c8248110e2927536b85434a2a1ba8dd1dee93e20c0fae86ff9c6caf133"
+}

@@ -1,0 +1,36 @@
+{
+  "dataset": "CAMELYON16",
+  "slide_id": "normal_042",
+  "patient": "normal_042",
+  "center": "0",
+  "label": 0,
+  "lesion_class": "negative",
+  "filename": "normal_042.tif",
+  "size": 914485186,
+  "md5": "b7dfa8a25bb44a4725aadd2a67b88709",
+  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/normal_042.tif",
+  "annotation": "",
+  "split": "train",
+  "path": "inputs\\slides\\normal_042.tif",
+  "width": 97280,
+  "height": 217600,
+  "levels": 10,
+  "mpp": null,
+  "objective": null,
+  "read_method": "HTTP range tiles",
+  "full_md5_verified": false,
+  "object_etag": "\"ad90b3bed77b5f64dbe2a0cf0070f080-110\"",
+  "published_md5": "b7dfa8a25bb44a4725aadd2a67b88709",
+  "count": 64,
+  "seed": 42,
+  "region_sha256": "a6ff5b443e8cbb3e7cfe147e136dbdd4bb19a2cef4cce3103d556c12ab256d6f",
+  "configuration": {
+    "weights": "028ff500e8bfa1f1e71ce32fd055b48e7913b64d2b721ac2f77fec2fb8339a9f",
+    "seed": 42,
+    "count": 64,
+    "conditions": [
+      "baseline"
+    ]
+  },
+  "feature_sha256": "858aa95e7cde2ae8686cefe03984f3b950d7ae042f575b01a3b5becd766cb7a9"
+}

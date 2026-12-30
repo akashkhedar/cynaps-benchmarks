@@ -1,0 +1,36 @@
+{
+  "dataset": "CAMELYON16",
+  "slide_id": "tumor_084",
+  "patient": "tumor_084",
+  "center": "1",
+  "label": 1,
+  "lesion_class": "macro",
+  "filename": "tumor_084.tif",
+  "size": 838426602,
+  "md5": "be2668c308fcbddca6d29ff2d9c9788c",
+  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_084.tif",
+  "annotation": "",
+  "split": "train",
+  "path": "inputs\\slides\\tumor_084.tif",
+  "width": 65536,
+  "height": 86016,
+  "levels": 9,
+  "mpp": null,
+  "objective": null,
+  "read_method": "HTTP range tiles",
+  "full_md5_verified": false,
+  "object_etag": "\"07cf90626279c30dbac15c0f3aeb3d56-100\"",
+  "published_md5": "be2668c308fcbddca6d29ff2d9c9788c",
+  "count": 64,
+  "seed": 42,
+  "region_sha256": "6e321c1a7c437fdeea5c16314146887e1f07e4f9f4799b189139ec70f8580da0",
+  "configuration": {
+    "weights": "f042bf11740737fa38161ad2c027a67bc6688d8f3d2aea2f3c1a2f8fad24f5c1",
+    "seed": 42,
+    "count": 64,
+    "conditions": [
+      "baseline"
+    ]
+  },
+  "feature_sha256": "2b279b7c94acfb3ec3f16bb4ae16ad5987aa2ac5fc2c0584bd120bc9a2ff498c"
+}

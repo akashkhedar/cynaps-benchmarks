@@ -8,6 +8,7 @@ Independent retrospective evaluation of AI models using public multi-reader and 
 | Speech AI | speechocean762, 5,000 clips with five independent expert ratings | 257 of 2,116 exact transcripts failed at least one expert quality threshold; 57 of 430 initially exact transcripts regressed after simulated telephony. | [Read the audit](02_speechocean762/docs/speechocean762_voice_eval_audit.md) |
 | Digital pathology | PathMNIST (7,180 test patches), NuInsSeg (31 organ-balanced patches) | Half-resolution resampling reduced classification accuracy from 91.27% to 39.86%; nuclei segmentation showed task-specific shifts. | [Read the technical report](03_digital_pathology/docs/Cynaps_Digital_Pathology_Robustness_Benchmark.pdf) |
 | Whole-slide pathology V2 | CAMELYON16 (4 slides), TCGA-LUAD (6 slides) | 672 matched regions; annotated local AUC 0.989 vs independently sampled slide AUC 0.750; TCGA-LUAD scores were more variable under JPEG. | [Read the V2 study](04_whole_slide_pathology/outputs/Cynaps_Whole_Slide_Pathology_V2.pdf) |
+| MIL and pathology foundation V3 | CAMELYON16 (8 train / 8 holdout), TCGA-LUAD (6 external) | Matched ABMIL and CLAM-SB heads on two frozen HistoEncoder variants; CLAM has higher mean AUC, ABMIL lower baseline bag variability in this small cohort. | [Read the V3 study](05_mil_foundation_pathology/outputs/Cynaps_MIL_Foundation_Benchmark_V3.pdf) |
 
 ## Setup
 
@@ -95,3 +96,7 @@ See the [reproducible pathology benchmark](03_digital_pathology/README.md) for p
 ## 4. Whole-slide pathology V2
 
 See the [whole-slide pathology benchmark](04_whole_slide_pathology/README.md) for public WSI sources, frozen model inference, paired preprocessing and bag sampling stability, nuclei consistency, and exact archived results.
+
+## 5. MIL and pathology foundation models V3
+
+See the [matched MIL and foundation encoder comparison](05_mil_foundation_pathology/README.md) for disjoint slide splits, paired evaluation, frozen features, trained ABMIL/CLAM-SB heads and reproducible archived outputs.
