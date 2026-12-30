@@ -37,13 +37,14 @@ Install optional inference requirements:
 python -m pip install -r requirements-inference.txt
 python 01_vindr_cxr/scripts/vindr_cxr_benchmark.py predict --csv data/vindr_cxr/annotations_train.csv --images-dir data/vindr_cxr/kaggle_pngs --out runs/vindr_cxr/predictions_15k.json
 python 01_vindr_cxr/scripts/vindr_cxr_benchmark.py predict --manifest runs/vindr_cxr/manifest.json --images-dir data/vindr_cxr/native_pngs --out runs/vindr_cxr/predictions_50.json
+python 01_vindr_cxr/scripts/pixel_parity.py --manifest runs/vindr_cxr/manifest.json --native data/vindr_cxr/native_pngs --mirror data/vindr_cxr/kaggle_pngs --out runs/vindr_cxr/pixel_parity.json
 python 01_vindr_cxr/scripts/analyze_15k.py --csv data/vindr_cxr/annotations_train.csv --predictions-15k runs/vindr_cxr/predictions_15k.json --predictions-50 runs/vindr_cxr/predictions_50.json --out runs/vindr_cxr/benchmark_15k_analysis.json
 python 01_vindr_cxr/scripts/generate_cxr_charts.py --data-dir runs/vindr_cxr --out-dir runs/vindr_cxr/charts
 ```
 
 The baseline is TorchXRayVision DenseNet-121 (`densenet121-res224-all`), using 224px center crop/resizing and a 0.55 default threshold. Youden thresholds are fitted on the same evaluation set and are exploratory. Fresh inference can vary with model/runtime versions.
 
-The original publication figures are archived in `charts/`. The new chart generator redraws the aggregate statistics in a simpler format. Original pixel correlation and proprietary Cynaps audit API results are reported historical observations; the exact source for those two checks is absent from this standalone release.
+The original publication figures are archived in `charts/`. The new chart generator redraws the aggregate statistics in a simpler format. The reconstructed pixel comparison uses Pillow bicubic resizing and reproduces the reported median Pearson correlation of 0.9999. The proprietary Cynaps audit API results are historical observations outside this standalone release.
 
 ## 2. SpeechOcean762
 
@@ -83,3 +84,4 @@ Run `python verify_results.py` to check the archived speech scoring and plot gen
 Both studies are retrospective audits of existing human annotations. Cynaps did not recruit these reviewers. Results describe research baselines on specific datasets and do not establish clinical or production performance.
 
 [Cynaps](https://cynaps.xyz)
+

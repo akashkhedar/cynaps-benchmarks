@@ -125,14 +125,15 @@ def safe_corr(a: np.ndarray, b: np.ndarray) -> dict[str, float | None]:
 
 def cmd_eval_slr101(args: argparse.Namespace) -> None:
     import torch
-    from transformers import AutoModelForSpeechSeq2Seq, AutoProcessor
+    from transformers import AutoModelForSpeechSeq2Seq, WhisperFeatureExtractor, WhisperTokenizerFast
 
     os.makedirs(os.environ["HF_HOME"], exist_ok=True)
     device = "cuda" if torch.cuda.is_available() and not args.cpu else "cpu"
     dtype = torch.float16 if device == "cuda" else torch.float32
     print(f"Loading Whisper model '{args.model}' on {device} ({dtype}) | HF_HOME={os.environ['HF_HOME']}")
 
-    processor = AutoProcessor.from_pretrained(args.model)
+    feature_extractor = WhisperFeatureExtractor.from_pretrained(args.model)
+    tokenizer = WhisperTokenizerFast.from_pretrained(args.model)
     model = AutoModelForSpeechSeq2Seq.from_pretrained(args.model, dtype=dtype).to(device)
     model.eval()
     is_multi = bool(getattr(model.generation_config, "is_multilingual", False)) and not args.model.endswith(".en")
@@ -177,7 +178,7 @@ def cmd_eval_slr101(args: argparse.Namespace) -> None:
     t0 = time.time()
 
     def run_batch(wavs: list[np.ndarray]) -> tuple[list[str], list[float]]:
-        inputs = processor(wavs, sampling_rate=16000, return_tensors="pt", padding=True)
+        inputs = feature_extractor(wavs, sampling_rate=16000, return_tensors="pt", padding=True)
         feats = inputs.input_features.to(device=device, dtype=dtype)
         gen_kwargs: dict[str, Any] = {
             "max_new_tokens": 64,
@@ -189,7 +190,7 @@ def cmd_eval_slr101(args: argparse.Namespace) -> None:
             gen_kwargs["task"] = "transcribe"
         with torch.no_grad():
             gen = model.generate(feats, **gen_kwargs)
-        texts = processor.batch_decode(gen.sequences, skip_special_tokens=True)
+        texts = tokenizer.batch_decode(gen.sequences, skip_special_tokens=True)
         confs: list[float] = []
         if getattr(gen, "scores", None):
             trans = model.compute_transition_scores(gen.sequences, gen.scores, normalize_logits=True)
@@ -387,19 +388,19 @@ ADIMA_LANG_CODES = {
 
 def cmd_eval_adima(args: argparse.Namespace) -> None:
     import torch
-    from transformers import AutoModelForSpeechSeq2Seq, AutoProcessor
+    from transformers import AutoModelForSpeechSeq2Seq, WhisperFeatureExtractor, WhisperTokenizerFast
 
     os.makedirs(os.environ["HF_HOME"], exist_ok=True)
     device = "cuda" if torch.cuda.is_available() and not args.cpu else "cpu"
     dtype = torch.float16 if device == "cuda" else torch.float32
     print(f"Loading Whisper model '{args.model}' on {device} ({dtype}) | HF_HOME={os.environ['HF_HOME']}")
 
-    processor = AutoProcessor.from_pretrained(args.model)
+    feature_extractor = WhisperFeatureExtractor.from_pretrained(args.model)
+    tokenizer = WhisperTokenizerFast.from_pretrained(args.model)
     model = AutoModelForSpeechSeq2Seq.from_pretrained(args.model, dtype=dtype).to(device)
     model.eval()
 
     # Check whether Odia token exists in tokenizer
-    tokenizer = processor.tokenizer
     supported_langs = set(getattr(tokenizer, "lang_to_id", {}).keys()) | set(getattr(tokenizer, "prefix_tokens", []))
 
     root = pathlib.Path(args.data_dir)
@@ -436,7 +437,7 @@ def cmd_eval_adima(args: argparse.Namespace) -> None:
     print(f"Sampled {len(all_rows)} ADIMA test clips across {len(buckets)} languages (target={per_lang_cap}/lang)")
 
     def transcribe_pair(wav_list: list[np.ndarray], lang_code: str | None) -> list[str]:
-        inputs = processor(wav_list, sampling_rate=16000, return_tensors="pt", padding=True)
+        inputs = feature_extractor(wav_list, sampling_rate=16000, return_tensors="pt", padding=True)
         feats = inputs.input_features.to(device=device, dtype=dtype)
         gen_kwargs: dict[str, Any] = {"task": "transcribe", "max_new_tokens": 96}
         if lang_code:
@@ -448,7 +449,7 @@ def cmd_eval_adima(args: argparse.Namespace) -> None:
                 # Fallback if language code unsupported by this checkpoint (e.g., Odia)
                 gen_kwargs.pop("language", None)
                 ids = model.generate(feats, **gen_kwargs)
-        return [s.strip() for s in processor.batch_decode(ids, skip_special_tokens=True)]
+        return [s.strip() for s in tokenizer.batch_decode(ids, skip_special_tokens=True)]
 
     t0 = time.time()
     lang_results: dict[str, Any] = {}
@@ -548,3 +549,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

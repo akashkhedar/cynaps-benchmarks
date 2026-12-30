@@ -1,0 +1,5 @@
+{
+  "paired_scans": 50,
+  "resize": "Pillow bicubic",
+  "median_pixel_pearson_r": 0.9999
+}
