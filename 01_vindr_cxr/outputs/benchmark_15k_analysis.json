@@ -1,0 +1,188 @@
+{
+  "dicom_vs_png_50_parity": {
+    "pairs": 600,
+    "pearson_r": 0.746,
+    "mae": 0.1068,
+    "max_abs_diff": 0.5041
+  },
+  "macro_auroc_vs_majority": 0.8458,
+  "macro_auroc_vs_any_reader": 0.8214,
+  "youden_calibration": {
+    "Atelectasis": {
+      "n_pos_maj": 62,
+      "n_pos_any": 187,
+      "auroc_maj": 0.643,
+      "auroc_any": 0.6613,
+      "default_sens": 0.1774,
+      "default_spec": 0.9132,
+      "youden_thr": 0.2151,
+      "youden_sens": 0.8871,
+      "youden_spec": 0.3966,
+      "fn_default": 51,
+      "fp_default": 1297
+    },
+    "Cardiomegaly": {
+      "n_pos_maj": 1817,
+      "n_pos_any": 2316,
+      "auroc_maj": 0.9113,
+      "auroc_any": 0.8883,
+      "default_sens": 0.4876,
+      "default_spec": 0.9596,
+      "youden_thr": 0.3174,
+      "youden_sens": 0.8828,
+      "youden_spec": 0.7914,
+      "fn_default": 931,
+      "fp_default": 533
+    },
+    "Consolidation": {
+      "n_pos_maj": 121,
+      "n_pos_any": 353,
+      "auroc_maj": 0.9224,
+      "auroc_any": 0.9144,
+      "default_sens": 0.2727,
+      "default_spec": 0.9847,
+      "youden_thr": 0.3098,
+      "youden_sens": 0.9174,
+      "youden_spec": 0.8011,
+      "fn_default": 88,
+      "fp_default": 228
+    },
+    "Edema": {
+      "n_pos_maj": 1,
+      "n_pos_any": 13,
+      "auroc_maj": 0.9903,
+      "auroc_any": 0.9345,
+      "default_sens": 0.0,
+      "default_spec": 0.9971,
+      "youden_thr": 0.514,
+      "youden_sens": 1.0,
+      "youden_spec": 0.9903,
+      "fn_default": 1,
+      "fp_default": 43
+    },
+    "Emphysema": {
+      "n_pos_maj": 14,
+      "n_pos_any": 81,
+      "auroc_maj": 0.8072,
+      "auroc_any": 0.7795,
+      "default_sens": 0.1429,
+      "default_spec": 0.9996,
+      "youden_thr": 0.5061,
+      "youden_sens": 0.6429,
+      "youden_spec": 0.9353,
+      "fn_default": 12,
+      "fp_default": 6
+    },
+    "Infiltration": {
+      "n_pos_maj": 245,
+      "n_pos_any": 613,
+      "auroc_maj": 0.856,
+      "auroc_any": 0.8171,
+      "default_sens": 0.5837,
+      "default_spec": 0.9011,
+      "youden_thr": 0.5293,
+      "youden_sens": 0.7755,
+      "youden_spec": 0.7823,
+      "fn_default": 102,
+      "fp_default": 1460
+    },
+    "Lung Opacity": {
+      "n_pos_maj": 547,
+      "n_pos_any": 1331,
+      "auroc_maj": 0.8784,
+      "auroc_any": 0.8308,
+      "default_sens": 0.5795,
+      "default_spec": 0.9309,
+      "youden_thr": 0.3942,
+      "youden_sens": 0.7971,
+      "youden_spec": 0.8136,
+      "fn_default": 230,
+      "fp_default": 999
+    },
+    "Nodule/Mass": {
+      "n_pos_maj": 409,
+      "n_pos_any": 841,
+      "auroc_maj": 0.7968,
+      "auroc_any": 0.7668,
+      "default_sens": 0.379,
+      "default_spec": 0.9536,
+      "youden_thr": 0.5077,
+      "youden_sens": 0.6528,
+      "youden_spec": 0.7919,
+      "fn_default": 254,
+      "fp_default": 677
+    },
+    "Pleural effusion": {
+      "n_pos_maj": 634,
+      "n_pos_any": 1038,
+      "auroc_maj": 0.9239,
+      "auroc_any": 0.8709,
+      "default_sens": 0.6593,
+      "default_spec": 0.9662,
+      "youden_thr": 0.3666,
+      "youden_sens": 0.8328,
+      "youden_spec": 0.8749,
+      "fn_default": 216,
+      "fp_default": 486
+    },
+    "Pleural thickening": {
+      "n_pos_maj": 882,
+      "n_pos_any": 2010,
+      "auroc_maj": 0.8388,
+      "auroc_any": 0.8233,
+      "default_sens": 0.1723,
+      "default_spec": 0.9885,
+      "youden_thr": 0.4002,
+      "youden_sens": 0.7834,
+      "youden_spec": 0.7542,
+      "fn_default": 730,
+      "fp_default": 163
+    },
+    "Pneumothorax": {
+      "n_pos_maj": 58,
+      "n_pos_any": 96,
+      "auroc_maj": 0.8444,
+      "auroc_any": 0.8266,
+      "default_sens": 0.0,
+      "default_spec": 0.9993,
+      "youden_thr": 0.423,
+      "youden_sens": 0.8103,
+      "youden_spec": 0.7809,
+      "fn_default": 58,
+      "fp_default": 10
+    },
+    "Pulmonary fibrosis": {
+      "n_pos_maj": 1017,
+      "n_pos_any": 1621,
+      "auroc_maj": 0.7374,
+      "auroc_any": 0.7435,
+      "default_sens": 0.1622,
+      "default_spec": 0.9742,
+      "youden_thr": 0.512,
+      "youden_sens": 0.5674,
+      "youden_spec": 0.7967,
+      "fn_default": 852,
+      "fp_default": 361
+    }
+  },
+  "binary_by_stratum": {
+    "disagreement": {
+      "tp": 2133,
+      "fp": 181,
+      "fn": 1188,
+      "tn": 351
+    },
+    "unanimous_normal": {
+      "tp": 0,
+      "fp": 1577,
+      "fn": 0,
+      "tn": 8901
+    },
+    "unanimous_pathology": {
+      "tp": 351,
+      "fp": 31,
+      "fn": 171,
+      "tn": 116
+    }
+  }
+}

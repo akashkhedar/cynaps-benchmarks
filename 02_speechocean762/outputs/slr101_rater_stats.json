@@ -1,0 +1,873 @@
+{
+  "dataset": "speechocean762 (OpenSLR SLR101 + jimbozhang/speechocean762 scores-detail.json)",
+  "citation": "Zhang et al., Interspeech 2021",
+  "license": "CC BY 4.0",
+  "n_clips": 5000,
+  "n_raters_per_clip": 5,
+  "total_sentence_ratings_per_dim": 25000,
+  "total_sentence_ratings_all_4_dims": 100000,
+  "speakers": {
+    "total": 250,
+    "child_lt18_clips": 2440,
+    "adult_ge18_clips": 2560,
+    "gender_counts": {
+      "m": 2500,
+      "f": 2500
+    }
+  },
+  "sentence_level": {
+    "accuracy": {
+      "n_clips": 5000,
+      "overall_mean": 7.608,
+      "overall_std": 1.868,
+      "mean_within_clip_std": 0.95,
+      "mean_clip_spread": 2.503,
+      "pct_unanimous_exact": 6.44,
+      "pct_spread_ge_2": 82.26,
+      "pct_spread_ge_3": 47.1,
+      "pct_spread_ge_4": 17.98,
+      "pct_spread_ge_5": 6.26,
+      "max_spread": 8.0,
+      "pairwise_exact_agree_pct": 30.24,
+      "pairwise_within_1pt_pct": 65.58,
+      "mean_pairwise_spearman": 0.5744,
+      "mean_pairwise_pearson": 0.6609,
+      "krippendorff_alpha_interval": 0.5988,
+      "icc": {
+        "icc_2_1": 0.6048,
+        "icc_2_k": 0.8844,
+        "msr": 11.8466,
+        "msc": 1314.8979,
+        "mse": 1.1369,
+        "rater_means": [
+          8.062,
+          7.469,
+          8.131,
+          6.872,
+          7.506
+        ]
+      },
+      "fleiss_kappa_exact_0_10": {
+        "kappa": 0.152,
+        "p_obs": 0.3024,
+        "p_exp": 0.1774,
+        "se_null": 0.00237,
+        "z": 64.14,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 11,
+        "band": "Slight"
+      },
+      "fleiss_kappa_3tier_0_5__6_8__9_10": {
+        "kappa": 0.2959,
+        "p_obs": 0.5799,
+        "p_exp": 0.4033,
+        "se_null": 0.00443,
+        "z": 66.79,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 3,
+        "band": "Fair"
+      },
+      "fleiss_kappa_binary_pass_ge7": {
+        "kappa": 0.4983,
+        "p_obs": 0.825,
+        "p_exp": 0.6512,
+        "se_null": 0.00945,
+        "z": 52.72,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 2,
+        "band": "Moderate"
+      },
+      "fleiss_kappa_binary_pass_ge8": {
+        "kappa": 0.3891,
+        "p_obs": 0.7148,
+        "p_exp": 0.5332,
+        "se_null": 0.0056,
+        "z": 69.45,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 2,
+        "band": "Fair"
+      },
+      "pct_split_pass_fail_ge7": 37.36,
+      "pct_split_pass_fail_ge8": 59.84,
+      "low_agreement_pct_ge3": 47.1
+    },
+    "fluency": {
+      "n_clips": 5000,
+      "overall_mean": 7.662,
+      "overall_std": 1.81,
+      "mean_within_clip_std": 1.106,
+      "mean_clip_spread": 2.9,
+      "pct_unanimous_exact": 0.16,
+      "pct_spread_ge_2": 94.08,
+      "pct_spread_ge_3": 64.92,
+      "pct_spread_ge_4": 26.54,
+      "pct_spread_ge_5": 4.18,
+      "max_spread": 7.0,
+      "pairwise_exact_agree_pct": 20.24,
+      "pairwise_within_1pt_pct": 56.03,
+      "mean_pairwise_spearman": 0.6386,
+      "mean_pairwise_pearson": 0.6903,
+      "krippendorff_alpha_interval": 0.4884,
+      "icc": {
+        "icc_2_1": 0.5138,
+        "icc_2_k": 0.8408,
+        "msr": 9.6788,
+        "msc": 4272.9979,
+        "mse": 0.822,
+        "rater_means": [
+          8.313,
+          8.076,
+          8.585,
+          6.701,
+          6.638
+        ]
+      },
+      "fleiss_kappa_exact_0_10": {
+        "kappa": 0.0449,
+        "p_obs": 0.2024,
+        "p_exp": 0.1649,
+        "se_null": 0.0021,
+        "z": 21.36,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 11,
+        "band": "Slight"
+      },
+      "fleiss_kappa_3tier_0_5__6_8__9_10": {
+        "kappa": 0.1745,
+        "p_obs": 0.5135,
+        "p_exp": 0.4107,
+        "se_null": 0.00442,
+        "z": 39.51,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 3,
+        "band": "Slight"
+      },
+      "fleiss_kappa_binary_pass_ge7": {
+        "kappa": 0.3309,
+        "p_obs": 0.7501,
+        "p_exp": 0.6266,
+        "se_null": 0.00862,
+        "z": 38.4,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 2,
+        "band": "Fair"
+      },
+      "fleiss_kappa_binary_pass_ge8": {
+        "kappa": 0.2897,
+        "p_obs": 0.655,
+        "p_exp": 0.5143,
+        "se_null": 0.00497,
+        "z": 58.29,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 2,
+        "band": "Fair"
+      },
+      "pct_split_pass_fail_ge7": 50.28,
+      "pct_split_pass_fail_ge8": 66.56,
+      "low_agreement_pct_ge3": 64.92
+    },
+    "prosodic": {
+      "n_clips": 5000,
+      "overall_mean": 7.352,
+      "overall_std": 1.784,
+      "mean_within_clip_std": 1.09,
+      "mean_clip_spread": 2.882,
+      "pct_unanimous_exact": 0.12,
+      "pct_spread_ge_2": 94.14,
+      "pct_spread_ge_3": 65.3,
+      "pct_spread_ge_4": 23.72,
+      "pct_spread_ge_5": 4.4,
+      "max_spread": 8.0,
+      "pairwise_exact_agree_pct": 20.49,
+      "pairwise_within_1pt_pct": 57.09,
+      "mean_pairwise_spearman": 0.6269,
+      "mean_pairwise_pearson": 0.6686,
+      "krippendorff_alpha_interval": 0.4893,
+      "icc": {
+        "icc_2_1": 0.5125,
+        "icc_2_k": 0.8402,
+        "msr": 9.4126,
+        "msc": 3784.3164,
+        "mse": 0.8687,
+        "rater_means": [
+          8.191,
+          7.694,
+          8.025,
+          6.301,
+          6.547
+        ]
+      },
+      "fleiss_kappa_exact_0_10": {
+        "kappa": 0.0457,
+        "p_obs": 0.2049,
+        "p_exp": 0.1669,
+        "se_null": 0.00218,
+        "z": 20.97,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 11,
+        "band": "Slight"
+      },
+      "fleiss_kappa_3tier_0_5__6_8__9_10": {
+        "kappa": 0.1792,
+        "p_obs": 0.5257,
+        "p_exp": 0.4221,
+        "se_null": 0.00495,
+        "z": 36.24,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 3,
+        "band": "Slight"
+      },
+      "fleiss_kappa_binary_pass_ge7": {
+        "kappa": 0.3013,
+        "p_obs": 0.7112,
+        "p_exp": 0.5866,
+        "se_null": 0.00732,
+        "z": 41.18,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 2,
+        "band": "Fair"
+      },
+      "fleiss_kappa_binary_pass_ge8": {
+        "kappa": 0.2686,
+        "p_obs": 0.6358,
+        "p_exp": 0.5021,
+        "se_null": 0.00455,
+        "z": 59.09,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 2,
+        "band": "Fair"
+      },
+      "pct_split_pass_fail_ge7": 58.74,
+      "pct_split_pass_fail_ge8": 70.7,
+      "low_agreement_pct_ge3": 65.3
+    },
+    "completeness": {
+      "n_clips": 5000,
+      "overall_mean": 0.994,
+      "overall_std": 0.047,
+      "mean_within_clip_std": 0.008,
+      "mean_clip_spread": 0.018,
+      "pct_unanimous_exact": 91.68,
+      "pct_spread_ge_2": 0.0,
+      "pct_spread_ge_3": 0.0,
+      "pct_spread_ge_4": 0.0,
+      "pct_spread_ge_5": 0.0,
+      "max_spread": 1.0,
+      "pairwise_exact_agree_pct": 99.7,
+      "pairwise_within_1pt_pct": 100.0,
+      "mean_pairwise_spearman": 0.2694,
+      "mean_pairwise_pearson": 0.5497,
+      "krippendorff_alpha_interval": 0.4596,
+      "icc": {
+        "icc_2_1": 0.4611,
+        "icc_2_k": 0.8105,
+        "msr": 0.0064,
+        "msc": 0.1526,
+        "mse": 0.0012,
+        "rater_means": [
+          0.998,
+          0.995,
+          0.995,
+          0.999,
+          0.985
+        ]
+      },
+      "fleiss_kappa_perfect_vs_incomplete": {
+        "kappa": 0.1703,
+        "p_obs": 0.9636,
+        "p_exp": 0.9561,
+        "se_null": 0.04103,
+        "z": 4.15,
+        "n_items": 5000,
+        "n_raters": 5,
+        "n_categories": 2,
+        "band": "Slight"
+      },
+      "pct_any_rater_incomplete": 8.32,
+      "pct_split_incomplete": 8.2
+    }
+  },
+  "rater_strictness_means": {
+    "accuracy": {
+      "E1": 8.062,
+      "E2": 7.469,
+      "E3": 8.131,
+      "E4": 6.872,
+      "E5": 7.506
+    },
+    "fluency": {
+      "E1": 8.313,
+      "E2": 8.076,
+      "E3": 8.585,
+      "E4": 6.701,
+      "E5": 6.638
+    },
+    "prosodic": {
+      "E1": 8.191,
+      "E2": 7.694,
+      "E3": 8.025,
+      "E4": 6.301,
+      "E5": 6.547
+    }
+  },
+  "strata_adult_vs_child": {
+    "child_lt18": {
+      "n_clips": 2440,
+      "age_range": [
+        6,
+        15
+      ],
+      "metrics": {
+        "accuracy": {
+          "n_clips": 2440,
+          "overall_mean": 7.96,
+          "overall_std": 1.501,
+          "mean_within_clip_std": 1.04,
+          "mean_clip_spread": 2.78,
+          "pct_unanimous_exact": 1.43,
+          "pct_spread_ge_2": 90.33,
+          "pct_spread_ge_3": 56.31,
+          "pct_spread_ge_4": 21.72,
+          "pct_spread_ge_5": 7.05,
+          "max_spread": 8.0,
+          "pairwise_exact_agree_pct": 24.42,
+          "pairwise_within_1pt_pct": 60.89,
+          "mean_pairwise_spearman": 0.3302,
+          "mean_pairwise_pearson": 0.4192,
+          "krippendorff_alpha_interval": 0.3034,
+          "icc": {
+            "icc_2_1": 0.3311,
+            "icc_2_k": 0.7122,
+            "msr": 4.9879,
+            "msc": 1136.3952,
+            "mse": 1.1042,
+            "rater_means": [
+              8.524,
+              7.983,
+              8.603,
+              6.913,
+              7.777
+            ]
+          },
+          "fleiss_kappa_exact_0_10": {
+            "kappa": 0.0316,
+            "p_obs": 0.2442,
+            "p_exp": 0.2195,
+            "se_null": 0.00401,
+            "z": 7.88,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 11,
+            "band": "Slight"
+          },
+          "fleiss_kappa_3tier_0_5__6_8__9_10": {
+            "kappa": 0.103,
+            "p_obs": 0.5299,
+            "p_exp": 0.4759,
+            "se_null": 0.00762,
+            "z": 13.51,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 3,
+            "band": "Slight"
+          },
+          "fleiss_kappa_binary_pass_ge7": {
+            "kappa": 0.2066,
+            "p_obs": 0.8168,
+            "p_exp": 0.7691,
+            "se_null": 0.02057,
+            "z": 10.05,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Fair"
+          },
+          "fleiss_kappa_binary_pass_ge8": {
+            "kappa": 0.1318,
+            "p_obs": 0.637,
+            "p_exp": 0.5818,
+            "se_null": 0.01025,
+            "z": 12.85,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Slight"
+          },
+          "pct_split_pass_fail_ge7": 40.0,
+          "pct_split_pass_fail_ge8": 76.52,
+          "low_agreement_pct_ge3": 56.31
+        },
+        "fluency": {
+          "n_clips": 2440,
+          "overall_mean": 7.867,
+          "overall_std": 1.521,
+          "mean_within_clip_std": 1.173,
+          "mean_clip_spread": 3.089,
+          "pct_unanimous_exact": 0.29,
+          "pct_spread_ge_2": 95.41,
+          "pct_spread_ge_3": 74.47,
+          "pct_spread_ge_4": 33.77,
+          "pct_spread_ge_5": 4.71,
+          "max_spread": 7.0,
+          "pairwise_exact_agree_pct": 18.61,
+          "pairwise_within_1pt_pct": 52.67,
+          "mean_pairwise_spearman": 0.384,
+          "mean_pairwise_pearson": 0.4915,
+          "krippendorff_alpha_interval": 0.194,
+          "icc": {
+            "icc_2_1": 0.267,
+            "icc_2_k": 0.6455,
+            "msr": 4.109,
+            "msc": 2809.9825,
+            "mse": 0.7133,
+            "rater_means": [
+              8.672,
+              8.286,
+              8.938,
+              6.687,
+              6.752
+            ]
+          },
+          "fleiss_kappa_exact_0_10": {
+            "kappa": -0.0024,
+            "p_obs": 0.1861,
+            "p_exp": 0.1881,
+            "se_null": 0.00324,
+            "z": -0.74,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 11,
+            "band": "Poor"
+          },
+          "fleiss_kappa_3tier_0_5__6_8__9_10": {
+            "kappa": 0.0498,
+            "p_obs": 0.4983,
+            "p_exp": 0.472,
+            "se_null": 0.00734,
+            "z": 6.78,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 3,
+            "band": "Slight"
+          },
+          "fleiss_kappa_binary_pass_ge7": {
+            "kappa": 0.0551,
+            "p_obs": 0.707,
+            "p_exp": 0.69,
+            "se_null": 0.01555,
+            "z": 3.54,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Slight"
+          },
+          "fleiss_kappa_binary_pass_ge8": {
+            "kappa": 0.0293,
+            "p_obs": 0.5395,
+            "p_exp": 0.5256,
+            "se_null": 0.00766,
+            "z": 3.83,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Slight"
+          },
+          "pct_split_pass_fail_ge7": 60.66,
+          "pct_split_pass_fail_ge8": 86.48,
+          "low_agreement_pct_ge3": 74.47
+        },
+        "prosodic": {
+          "n_clips": 2440,
+          "overall_mean": 7.572,
+          "overall_std": 1.449,
+          "mean_within_clip_std": 1.094,
+          "mean_clip_spread": 2.894,
+          "pct_unanimous_exact": 0.16,
+          "pct_spread_ge_2": 95.08,
+          "pct_spread_ge_3": 66.68,
+          "pct_spread_ge_4": 23.28,
+          "pct_spread_ge_5": 3.44,
+          "max_spread": 8.0,
+          "pairwise_exact_agree_pct": 19.93,
+          "pairwise_within_1pt_pct": 56.53,
+          "mean_pairwise_spearman": 0.3908,
+          "mean_pairwise_pearson": 0.4864,
+          "krippendorff_alpha_interval": 0.2251,
+          "icc": {
+            "icc_2_1": 0.2881,
+            "icc_2_k": 0.6693,
+            "msr": 3.9934,
+            "msc": 2267.5327,
+            "mse": 0.6988,
+            "rater_means": [
+              8.558,
+              7.894,
+              8.28,
+              6.329,
+              6.801
+            ]
+          },
+          "fleiss_kappa_exact_0_10": {
+            "kappa": -0.0037,
+            "p_obs": 0.1993,
+            "p_exp": 0.2022,
+            "se_null": 0.00354,
+            "z": -1.04,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 11,
+            "band": "Poor"
+          },
+          "fleiss_kappa_3tier_0_5__6_8__9_10": {
+            "kappa": 0.0666,
+            "p_obs": 0.5388,
+            "p_exp": 0.5058,
+            "se_null": 0.00915,
+            "z": 7.28,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 3,
+            "band": "Slight"
+          },
+          "fleiss_kappa_binary_pass_ge7": {
+            "kappa": 0.0298,
+            "p_obs": 0.6533,
+            "p_exp": 0.6426,
+            "se_null": 0.01311,
+            "z": 2.27,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Slight"
+          },
+          "fleiss_kappa_binary_pass_ge8": {
+            "kappa": 0.0414,
+            "p_obs": 0.5293,
+            "p_exp": 0.5089,
+            "se_null": 0.00685,
+            "z": 6.04,
+            "n_items": 2440,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Slight"
+          },
+          "pct_split_pass_fail_ge7": 71.76,
+          "pct_split_pass_fail_ge8": 87.95,
+          "low_agreement_pct_ge3": 66.68
+        }
+      }
+    },
+    "adult_ge18": {
+      "n_clips": 2560,
+      "age_range": [
+        19,
+        43
+      ],
+      "metrics": {
+        "accuracy": {
+          "n_clips": 2560,
+          "overall_mean": 7.272,
+          "overall_std": 2.106,
+          "mean_within_clip_std": 0.864,
+          "mean_clip_spread": 2.239,
+          "pct_unanimous_exact": 11.21,
+          "pct_spread_ge_2": 74.57,
+          "pct_spread_ge_3": 38.32,
+          "pct_spread_ge_4": 14.41,
+          "pct_spread_ge_5": 5.51,
+          "max_spread": 7.0,
+          "pairwise_exact_agree_pct": 35.79,
+          "pairwise_within_1pt_pct": 70.05,
+          "mean_pairwise_spearman": 0.7208,
+          "mean_pairwise_pearson": 0.7526,
+          "krippendorff_alpha_interval": 0.7209,
+          "icc": {
+            "icc_2_1": 0.7228,
+            "icc_2_k": 0.9288,
+            "msr": 17.2332,
+            "msc": 364.3792,
+            "mse": 1.096,
+            "rater_means": [
+              7.622,
+              6.979,
+              7.681,
+              6.832,
+              7.247
+            ]
+          },
+          "fleiss_kappa_exact_0_10": {
+            "kappa": 0.2453,
+            "p_obs": 0.3579,
+            "p_exp": 0.1492,
+            "se_null": 0.00283,
+            "z": 86.64,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 11,
+            "band": "Fair"
+          },
+          "fleiss_kappa_3tier_0_5__6_8__9_10": {
+            "kappa": 0.4195,
+            "p_obs": 0.6275,
+            "p_exp": 0.3583,
+            "se_null": 0.00514,
+            "z": 81.59,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 3,
+            "band": "Moderate"
+          },
+          "fleiss_kappa_binary_pass_ge7": {
+            "kappa": 0.611,
+            "p_obs": 0.8328,
+            "p_exp": 0.5702,
+            "se_null": 0.00949,
+            "z": 64.37,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Substantial"
+          },
+          "fleiss_kappa_binary_pass_ge8": {
+            "kappa": 0.5722,
+            "p_obs": 0.7891,
+            "p_exp": 0.5069,
+            "se_null": 0.00659,
+            "z": 86.79,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Moderate"
+          },
+          "pct_split_pass_fail_ge7": 34.84,
+          "pct_split_pass_fail_ge8": 43.95,
+          "low_agreement_pct_ge3": 38.32
+        },
+        "fluency": {
+          "n_clips": 2560,
+          "overall_mean": 7.467,
+          "overall_std": 2.029,
+          "mean_within_clip_std": 1.042,
+          "mean_clip_spread": 2.721,
+          "pct_unanimous_exact": 0.04,
+          "pct_spread_ge_2": 92.81,
+          "pct_spread_ge_3": 55.82,
+          "pct_spread_ge_4": 19.65,
+          "pct_spread_ge_5": 3.67,
+          "max_spread": 7.0,
+          "pairwise_exact_agree_pct": 21.79,
+          "pairwise_within_1pt_pct": 59.23,
+          "mean_pairwise_spearman": 0.7749,
+          "mean_pairwise_pearson": 0.7693,
+          "krippendorff_alpha_interval": 0.6364,
+          "icc": {
+            "icc_2_1": 0.6471,
+            "icc_2_k": 0.9016,
+            "msr": 14.6015,
+            "msc": 1584.7181,
+            "mse": 0.8783,
+            "rater_means": [
+              7.97,
+              7.876,
+              8.248,
+              6.714,
+              6.529
+            ]
+          },
+          "fleiss_kappa_exact_0_10": {
+            "kappa": 0.0804,
+            "p_obs": 0.2179,
+            "p_exp": 0.1495,
+            "se_null": 0.00276,
+            "z": 29.12,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 11,
+            "band": "Slight"
+          },
+          "fleiss_kappa_3tier_0_5__6_8__9_10": {
+            "kappa": 0.2521,
+            "p_obs": 0.528,
+            "p_exp": 0.3689,
+            "se_null": 0.00531,
+            "z": 47.48,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 3,
+            "band": "Fair"
+          },
+          "fleiss_kappa_binary_pass_ge7": {
+            "kappa": 0.5051,
+            "p_obs": 0.7912,
+            "p_exp": 0.5781,
+            "se_null": 0.00984,
+            "z": 51.31,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Moderate"
+          },
+          "fleiss_kappa_binary_pass_ge8": {
+            "kappa": 0.5238,
+            "p_obs": 0.765,
+            "p_exp": 0.5065,
+            "se_null": 0.00657,
+            "z": 79.7,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Moderate"
+          },
+          "pct_split_pass_fail_ge7": 40.39,
+          "pct_split_pass_fail_ge8": 47.58,
+          "low_agreement_pct_ge3": 55.82
+        },
+        "prosodic": {
+          "n_clips": 2560,
+          "overall_mean": 7.141,
+          "overall_std": 2.03,
+          "mean_within_clip_std": 1.086,
+          "mean_clip_spread": 2.87,
+          "pct_unanimous_exact": 0.08,
+          "pct_spread_ge_2": 93.24,
+          "pct_spread_ge_3": 63.98,
+          "pct_spread_ge_4": 24.14,
+          "pct_spread_ge_5": 5.31,
+          "max_spread": 6.0,
+          "pairwise_exact_agree_pct": 21.03,
+          "pairwise_within_1pt_pct": 57.62,
+          "mean_pairwise_spearman": 0.74,
+          "mean_pairwise_pearson": 0.7351,
+          "krippendorff_alpha_interval": 0.6064,
+          "icc": {
+            "icc_2_1": 0.618,
+            "icc_2_k": 0.89,
+            "msr": 14.1279,
+            "msc": 1589.9041,
+            "mse": 1.0023,
+            "rater_means": [
+              7.842,
+              7.503,
+              7.782,
+              6.275,
+              6.304
+            ]
+          },
+          "fleiss_kappa_exact_0_10": {
+            "kappa": 0.0781,
+            "p_obs": 0.2103,
+            "p_exp": 0.1434,
+            "se_null": 0.00271,
+            "z": 28.85,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 11,
+            "band": "Slight"
+          },
+          "fleiss_kappa_3tier_0_5__6_8__9_10": {
+            "kappa": 0.2297,
+            "p_obs": 0.5132,
+            "p_exp": 0.3681,
+            "se_null": 0.00546,
+            "z": 42.05,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 3,
+            "band": "Fair"
+          },
+          "fleiss_kappa_binary_pass_ge7": {
+            "kappa": 0.4851,
+            "p_obs": 0.7663,
+            "p_exp": 0.5462,
+            "se_null": 0.00842,
+            "z": 57.63,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Moderate"
+          },
+          "fleiss_kappa_binary_pass_ge8": {
+            "kappa": 0.4747,
+            "p_obs": 0.7373,
+            "p_exp": 0.5,
+            "se_null": 0.00625,
+            "z": 75.95,
+            "n_items": 2560,
+            "n_raters": 5,
+            "n_categories": 2,
+            "band": "Moderate"
+          },
+          "pct_split_pass_fail_ge7": 46.33,
+          "pct_split_pass_fail_ge8": 54.26,
+          "low_agreement_pct_ge3": 63.98
+        }
+      }
+    }
+  },
+  "word_and_phoneme_level": {
+    "n_words": 31816,
+    "accuracy_unanimous_perfect_pct": 58.61,
+    "accuracy_any_rater_deducted": 13169,
+    "accuracy_fleiss_kappa_error_binary": {
+      "kappa": 0.4054,
+      "p_obs": 0.834,
+      "p_exp": 0.7208,
+      "se_null": 0.0048,
+      "z": 84.47,
+      "n_items": 31816,
+      "n_raters": 5,
+      "n_categories": 2
+    },
+    "accuracy_krippendorff_alpha": 0.5997,
+    "stress_unanimous_perfect_pct": 81.97,
+    "stress_any_rater_deducted": 5735,
+    "stress_fleiss_kappa_error_binary": {
+      "kappa": 0.1141,
+      "p_obs": 0.9199,
+      "p_exp": 0.9096,
+      "se_null": 0.01082,
+      "z": 10.55,
+      "n_items": 31816,
+      "n_raters": 5,
+      "n_categories": 2
+    },
+    "phones_unanimous_exact_match_pct": 60.21,
+    "phones_any_error_flagged_count": 13169,
+    "phones_any_error_flagged_pct": 41.39,
+    "phones_error_words_exact_split_count": 12658,
+    "phones_error_words_exact_split_pct": 96.12,
+    "phones_error_vs_clean_split_count": 11536,
+    "phones_error_vs_clean_split_pct": 87.6,
+    "phone_error_symbol_counts_all_5_raters": {
+      "flawed_brace": 9298,
+      "wrong_paren": 15753,
+      "inserted_bracket": 2423
+    },
+    "per_rater_words_flagged_count": [
+      4151,
+      10912,
+      5391,
+      3203,
+      3021
+    ],
+    "per_rater_words_flagged_pct": [
+      13.05,
+      34.3,
+      16.94,
+      10.07,
+      9.5
+    ]
+  }
+}

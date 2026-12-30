@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+runs/
+.env
+*.dicom
+*.dcm
+*.wav
+*.parquet
+**/outputs/local_*.json
+**/outputs/recomputed*.json

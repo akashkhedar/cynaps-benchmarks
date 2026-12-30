@@ -1,0 +1,312 @@
+{
+  "source": "VinDr-CXR (annotations_train.csv \u2014 Nguyen et al., Scientific Data 2022)",
+  "retrospective_disclaimer": "Retrospective analysis of existing anonymized radiologist annotations from the public VinDr-CXR dataset. Cynaps did not recruit these radiologists.",
+  "meta": {
+    "csv_rows": 69052,
+    "total_images": 15000,
+    "distinct_rad_ids": [
+      "R1",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9"
+    ],
+    "num_distinct_rad_ids": 17,
+    "rater_count_distribution": {
+      "3": 15000
+    },
+    "class_row_counts": {
+      "No finding": 31685,
+      "Aortic enlargement": 7193,
+      "Cardiomegaly": 5443,
+      "Pleural thickening": 4884,
+      "Pulmonary fibrosis": 4659,
+      "Nodule/Mass": 2611,
+      "Lung Opacity": 2493,
+      "Pleural effusion": 2483,
+      "Other lesion": 2228,
+      "Infiltration": 1247,
+      "ILD": 1015,
+      "Calcification": 967,
+      "Consolidation": 556,
+      "Rib fracture": 300,
+      "Atelectasis": 280,
+      "Mediastinal shift": 270,
+      "Pneumothorax": 226,
+      "Enlarged PA": 188,
+      "Emphysema": 141,
+      "Lung cavity": 91,
+      "Lung cyst": 43,
+      "Clavicle fracture": 30,
+      "Edema": 19
+    }
+  },
+  "population_stats": {
+    "eligible_scans": 15000,
+    "require_raters": 3,
+    "strata": {
+      "unanimous_normal": 10478,
+      "unanimous_pathology": 669,
+      "disagreement": 3853
+    },
+    "disagreement_rate_pct": 25.69,
+    "normal_vs_abnormal_splits": 128,
+    "normal_vs_abnormal_split_pct": 0.85,
+    "overall_fleiss_kappa": {
+      "kappa": 0.5635,
+      "observed_agreement": 0.7819,
+      "chance_agreement": 0.5003,
+      "se_null": 0.00631,
+      "z_score": 89.254,
+      "p_value": 0.0,
+      "interpretation": "Moderate Agreement",
+      "num_items": 15000,
+      "raters_per_item": 3
+    },
+    "macro_class_kappa": 0.4686,
+    "per_class": [
+      {
+        "label": "Edema",
+        "positive_rate": 0.0003,
+        "positive_votes": 14,
+        "split_tasks": 13,
+        "fleiss_kappa": 0.0711,
+        "observed_agreement": 0.9994,
+        "chance_agreement": 0.9994,
+        "interpretation": "Slight Agreement"
+      },
+      {
+        "label": "Clavicle fracture",
+        "positive_rate": 0.0006,
+        "positive_votes": 29,
+        "split_tasks": 26,
+        "fleiss_kappa": 0.1029,
+        "observed_agreement": 0.9988,
+        "chance_agreement": 0.9987,
+        "interpretation": "Slight Agreement"
+      },
+      {
+        "label": "Lung cyst",
+        "positive_rate": 0.0008,
+        "positive_votes": 38,
+        "split_tasks": 32,
+        "fleiss_kappa": 0.1572,
+        "observed_agreement": 0.9986,
+        "chance_agreement": 0.9983,
+        "interpretation": "Slight Agreement"
+      },
+      {
+        "label": "Enlarged PA",
+        "positive_rate": 0.0035,
+        "positive_votes": 156,
+        "split_tasks": 127,
+        "fleiss_kappa": 0.1831,
+        "observed_agreement": 0.9944,
+        "chance_agreement": 0.9931,
+        "interpretation": "Slight Agreement"
+      },
+      {
+        "label": "Emphysema",
+        "positive_rate": 0.0022,
+        "positive_votes": 101,
+        "split_tasks": 75,
+        "fleiss_kappa": 0.2558,
+        "observed_agreement": 0.9967,
+        "chance_agreement": 0.9955,
+        "interpretation": "Fair Agreement"
+      },
+      {
+        "label": "Other lesion",
+        "positive_rate": 0.0365,
+        "positive_votes": 1643,
+        "split_tasks": 1027,
+        "fleiss_kappa": 0.3512,
+        "observed_agreement": 0.9544,
+        "chance_agreement": 0.9296,
+        "interpretation": "Fair Agreement"
+      },
+      {
+        "label": "Consolidation",
+        "positive_rate": 0.0112,
+        "positive_votes": 505,
+        "split_tasks": 322,
+        "fleiss_kappa": 0.3551,
+        "observed_agreement": 0.9857,
+        "chance_agreement": 0.9778,
+        "interpretation": "Fair Agreement"
+      },
+      {
+        "label": "Atelectasis",
+        "positive_rate": 0.0059,
+        "positive_votes": 267,
+        "split_tasks": 169,
+        "fleiss_kappa": 0.3633,
+        "observed_agreement": 0.9925,
+        "chance_agreement": 0.9882,
+        "interpretation": "Fair Agreement"
+      },
+      {
+        "label": "Lung Opacity",
+        "positive_rate": 0.0454,
+        "positive_votes": 2045,
+        "split_tasks": 1164,
+        "fleiss_kappa": 0.4037,
+        "observed_agreement": 0.9483,
+        "chance_agreement": 0.9132,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "Calcification",
+        "positive_rate": 0.0154,
+        "positive_votes": 692,
+        "split_tasks": 401,
+        "fleiss_kappa": 0.4115,
+        "observed_agreement": 0.9822,
+        "chance_agreement": 0.9697,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "Infiltration",
+        "positive_rate": 0.0211,
+        "positive_votes": 949,
+        "split_tasks": 522,
+        "fleiss_kappa": 0.4381,
+        "observed_agreement": 0.9768,
+        "chance_agreement": 0.9587,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "Pleural thickening",
+        "positive_rate": 0.0724,
+        "positive_votes": 3257,
+        "split_tasks": 1645,
+        "fleiss_kappa": 0.4555,
+        "observed_agreement": 0.9269,
+        "chance_agreement": 0.8657,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "ILD",
+        "positive_rate": 0.0138,
+        "positive_votes": 620,
+        "split_tasks": 326,
+        "fleiss_kappa": 0.4668,
+        "observed_agreement": 0.9855,
+        "chance_agreement": 0.9728,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "Lung cavity",
+        "positive_rate": 0.0018,
+        "positive_votes": 80,
+        "split_tasks": 42,
+        "fleiss_kappa": 0.4741,
+        "observed_agreement": 0.9981,
+        "chance_agreement": 0.9965,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "Nodule/Mass",
+        "positive_rate": 0.0318,
+        "positive_votes": 1431,
+        "split_tasks": 660,
+        "fleiss_kappa": 0.5236,
+        "observed_agreement": 0.9707,
+        "chance_agreement": 0.9384,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "Rib fracture",
+        "positive_rate": 0.0033,
+        "positive_votes": 150,
+        "split_tasks": 71,
+        "fleiss_kappa": 0.5251,
+        "observed_agreement": 0.9968,
+        "chance_agreement": 0.9934,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "Mediastinal shift",
+        "positive_rate": 0.006,
+        "positive_votes": 270,
+        "split_tasks": 115,
+        "fleiss_kappa": 0.5715,
+        "observed_agreement": 0.9949,
+        "chance_agreement": 0.9881,
+        "interpretation": "Moderate Agreement"
+      },
+      {
+        "label": "Pulmonary fibrosis",
+        "positive_rate": 0.0727,
+        "positive_votes": 3271,
+        "split_tasks": 988,
+        "fleiss_kappa": 0.6743,
+        "observed_agreement": 0.9561,
+        "chance_agreement": 0.8652,
+        "interpretation": "Substantial Agreement"
+      },
+      {
+        "label": "Pleural effusion",
+        "positive_rate": 0.0469,
+        "positive_votes": 2111,
+        "split_tasks": 599,
+        "fleiss_kappa": 0.7023,
+        "observed_agreement": 0.9734,
+        "chance_agreement": 0.9106,
+        "interpretation": "Substantial Agreement"
+      },
+      {
+        "label": "Pneumothorax",
+        "positive_rate": 0.0044,
+        "positive_votes": 199,
+        "split_tasks": 51,
+        "fleiss_kappa": 0.7426,
+        "observed_agreement": 0.9977,
+        "chance_agreement": 0.9912,
+        "interpretation": "Substantial Agreement"
+      },
+      {
+        "label": "Aortic enlargement",
+        "positive_rate": 0.1597,
+        "positive_votes": 7188,
+        "split_tasks": 1354,
+        "fleiss_kappa": 0.7758,
+        "observed_agreement": 0.9398,
+        "chance_agreement": 0.7316,
+        "interpretation": "Substantial Agreement"
+      },
+      {
+        "label": "Cardiomegaly",
+        "positive_rate": 0.1207,
+        "positive_votes": 5430,
+        "split_tasks": 1019,
+        "fleiss_kappa": 0.7866,
+        "observed_agreement": 0.9547,
+        "chance_agreement": 0.7878,
+        "interpretation": "Substantial Agreement"
+      },
+      {
+        "label": "No finding",
+        "positive_rate": 0.7041,
+        "positive_votes": 31685,
+        "split_tasks": 128,
+        "fleiss_kappa": 0.9863,
+        "observed_agreement": 0.9943,
+        "chance_agreement": 0.5833,
+        "interpretation": "Almost Perfect Agreement"
+      }
+    ]
+  }
+}

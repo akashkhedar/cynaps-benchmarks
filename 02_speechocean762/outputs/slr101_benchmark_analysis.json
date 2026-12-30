@@ -1,0 +1,140 @@
+{
+  "dataset": "speechocean762 (OpenSLR SLR101 + scores-detail.json)",
+  "model": "openai/whisper-small.en",
+  "normalization": "lowercase + strip punctuation + digit-by-digit word expansion (0-9 -> zero..nine)",
+  "n_clips": 5000,
+  "overall_fair": {
+    "mean_wer_16k": 0.2625,
+    "mean_cer_16k": 0.1759,
+    "n_zero_wer": 2116,
+    "pct_zero_wer": 42.32,
+    "zero_wer_yet_accuracy_lt7": 105,
+    "zero_wer_yet_accuracy_lt7_pct": 4.96,
+    "zero_wer_yet_fluency_lt7": 123,
+    "zero_wer_yet_fluency_lt7_pct": 5.81,
+    "zero_wer_yet_prosody_lt7": 221,
+    "zero_wer_yet_prosody_lt7_pct": 10.44,
+    "zero_wer_yet_any_dim_lt7": 257,
+    "zero_wer_yet_any_dim_lt7_pct": 12.15
+  },
+  "correlations_vs_5expert_mean": {
+    "neg_wer_vs_accuracy": {
+      "pearson_r": 0.5325,
+      "spearman_rho": 0.5674,
+      "n": 5000
+    },
+    "neg_wer_vs_fluency": {
+      "pearson_r": 0.5054,
+      "spearman_rho": 0.5148,
+      "n": 5000
+    },
+    "neg_wer_vs_prosodic": {
+      "pearson_r": 0.5149,
+      "spearman_rho": 0.5266,
+      "n": 5000
+    },
+    "conf_vs_accuracy": {
+      "pearson_r": 0.469,
+      "spearman_rho": 0.4975,
+      "n": 5000
+    },
+    "conf_vs_fluency": {
+      "pearson_r": 0.464,
+      "spearman_rho": 0.4732,
+      "n": 5000
+    },
+    "conf_vs_prosodic": {
+      "pearson_r": 0.4741,
+      "spearman_rho": 0.4824,
+      "n": 5000
+    }
+  },
+  "strata_fair": {
+    "low_spread_le1": {
+      "n": 887,
+      "mean_wer": 0.4014,
+      "mean_cer": 0.2755,
+      "pct_zero_wer": 31.12,
+      "mean_accuracy": 6.652,
+      "corr_neg_wer_vs_acc": {
+        "pearson_r": 0.5997,
+        "spearman_rho": 0.7256,
+        "n": 887
+      }
+    },
+    "mid_spread_2": {
+      "n": 1758,
+      "mean_wer": 0.1923,
+      "mean_cer": 0.1279,
+      "pct_zero_wer": 52.22,
+      "mean_accuracy": 8.169,
+      "corr_neg_wer_vs_acc": {
+        "pearson_r": 0.4862,
+        "spearman_rho": 0.4977,
+        "n": 1758
+      }
+    },
+    "high_spread_ge3": {
+      "n": 2355,
+      "mean_wer": 0.2627,
+      "mean_cer": 0.1743,
+      "pct_zero_wer": 39.15,
+      "mean_accuracy": 7.549,
+      "corr_neg_wer_vs_acc": {
+        "pearson_r": 0.4303,
+        "spearman_rho": 0.4711,
+        "n": 2355
+      }
+    },
+    "adult_ge18": {
+      "n": 2560,
+      "mean_wer": 0.2476,
+      "mean_cer": 0.1708,
+      "pct_zero_wer": 42.81,
+      "mean_accuracy": 7.272,
+      "corr_neg_wer_vs_acc": {
+        "pearson_r": 0.6714,
+        "spearman_rho": 0.661,
+        "n": 2560
+      }
+    },
+    "child_lt18": {
+      "n": 2440,
+      "mean_wer": 0.2783,
+      "mean_cer": 0.1814,
+      "pct_zero_wer": 41.8,
+      "mean_accuracy": 7.96,
+      "corr_neg_wer_vs_acc": {
+        "pearson_r": 0.47,
+        "spearman_rho": 0.4997,
+        "n": 2440
+      }
+    }
+  },
+  "telephony_drift_8k_mulaw_fair": {
+    "n_clips": 1000,
+    "wer_16k_mean": 0.2488,
+    "wer_8k_mulaw_mean": 0.2793,
+    "wer_abs_delta": 0.0305,
+    "wer_rel_increase_pct": 12.27,
+    "cer_16k_mean": 0.1558,
+    "cer_8k_mulaw_mean": 0.183,
+    "pct_transcript_changed": 40.8,
+    "n_transcript_changed": 408,
+    "mean_cer_16k_vs_8k": 0.1259,
+    "wer_pearson_r_16k_vs_8k": {
+      "pearson_r": 0.7969,
+      "spearman_rho": 0.8252,
+      "n": 1000
+    },
+    "zero_wer_at_16k_count": 430,
+    "zero_wer_at_16k_broke_at_8k_count": 57,
+    "zero_wer_at_16k_broke_at_8k_pct": 13.26,
+    "catastrophic_flip_lt05_to_ge10": 14,
+    "nondigit_subset_n": 881,
+    "nondigit_pct_changed": 42.22,
+    "nondigit_wer_16k": 0.2549,
+    "nondigit_wer_8k": 0.2867,
+    "nondigit_mean_drift_cer": 0.1247
+  }
+}
