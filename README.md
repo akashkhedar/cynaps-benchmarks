@@ -7,6 +7,7 @@ Independent retrospective evaluation of AI models using public multi-reader and 
 | Chest X-ray AI | VinDr-CXR, 15,000 scans and three independent reads per scan | Matched preprocessing paths yielded probability correlation 0.746 across 600 pairs despite near-identical pixel correlation. | [Read the audit](01_vindr_cxr/docs/vindr_cxr_multi_reader_audit.md) |
 | Speech AI | speechocean762, 5,000 clips with five independent expert ratings | 257 of 2,116 exact transcripts failed at least one expert quality threshold; 57 of 430 initially exact transcripts regressed after simulated telephony. | [Read the audit](02_speechocean762/docs/speechocean762_voice_eval_audit.md) |
 | Digital pathology | PathMNIST (7,180 test patches), NuInsSeg (31 organ-balanced patches) | Half-resolution resampling reduced classification accuracy from 91.27% to 39.86%; nuclei segmentation showed task-specific shifts. | [Read the technical report](03_digital_pathology/docs/Cynaps_Digital_Pathology_Robustness_Benchmark.pdf) |
+| Whole-slide pathology V2 | CAMELYON16 (4 slides), TCGA-LUAD (6 slides) | 672 matched regions; annotated local AUC 0.989 vs independently sampled slide AUC 0.750; TCGA-LUAD scores were more variable under JPEG. | [Read the V2 study](04_whole_slide_pathology/outputs/Cynaps_Whole_Slide_Pathology_V2.pdf) |
 
 For digital pathology, [regenerate the report from archived results](#3-digital-pathology) without model or dataset downloads, or use its separate Python 3.11 environment for fresh inference.
 
@@ -101,3 +102,12 @@ For studies 1 and 2, run `python verify_results.py` to check the archived speech
 The chest X-ray and speech studies are retrospective audits of existing human annotations. Cynaps did not recruit these reviewers. Results describe research baselines on specific datasets and do not establish clinical or production performance.
 
 [Cynaps](https://cynaps.xyz)
+
+
+## 3. Digital pathology
+
+See the [reproducible pathology benchmark](03_digital_pathology/README.md) for public datasets, frozen models, paired stress tests, archived measurements and setup instructions.
+
+## 4. Whole-slide pathology V2
+
+See the [whole-slide pathology benchmark](04_whole_slide_pathology/README.md) for public WSI sources, frozen model inference, paired preprocessing and bag sampling stability, nuclei consistency, and exact archived results.
