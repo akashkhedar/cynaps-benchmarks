@@ -1,0 +1,32 @@
+id,group,image,mask,ignore
+human_bladder_11,human bladder,human bladder/tissue images/human_bladder_11.png,human bladder/label masks modify/human_bladder_11.tif,human bladder/vague areas/mask binary/human_bladder_11.png
+human_brain_10,human brain,human brain/tissue images/human_brain_10.png,human brain/label masks modify/human_brain_10.tif,human brain/vague areas/mask binary/human_brain_10.png
+human_cardia_1,human cardia,human cardia/tissue images/human_cardia_1.png,human cardia/label masks modify/human_cardia_1.tif,human cardia/vague areas/mask binary/human_cardia_1.png
+human_cerebellum_9,human cerebellum,human cerebellum/tissue images/human_cerebellum_9.png,human cerebellum/label masks modify/human_cerebellum_9.tif,human cerebellum/vague areas/mask binary/human_cerebellum_9.png
+human_epiglottis_2,human epiglottis,human epiglottis/tissue images/human_epiglottis_2.png,human epiglottis/label masks modify/human_epiglottis_2.tif,human epiglottis/vague areas/mask binary/human_epiglottis_2.png
+human_jejunum_04,human jejunum,human jejunum/tissue images/human_jejunum_04.png,human jejunum/label masks modify/human_jejunum_04.tif,human jejunum/vague areas/mask binary/human_jejunum_04.png
+human_kidney_04,human kidney,human kidney/tissue images/human_kidney_04.png,human kidney/label masks modify/human_kidney_04.tif,human kidney/vague areas/mask binary/human_kidney_04.png
+human_liver_09,human liver,human liver/tissue images/human_liver_09.png,human liver/label masks modify/human_liver_09.tif,human liver/vague areas/mask binary/human_liver_09.png
+human_lung_10,human lung,human lung/tissue images/human_lung_10.png,human lung/label masks modify/human_lung_10.tif,human lung/vague areas/mask binary/human_lung_10.png
+human_melanoma_11,human melanoma,human melanoma/tissue images/human_melanoma_11.png,human melanoma/label masks modify/human_melanoma_11.tif,human melanoma/vague areas/mask binary/human_melanoma_11.png
+human_muscle_9,human muscle,human muscle/tissue images/human_muscle_9.png,human muscle/label masks modify/human_muscle_9.tif,human muscle/vague areas/mask binary/human_muscle_9.png
+human_oesophagus_06,human oesophagus,human oesophagus/tissue images/human_oesophagus_06.png,human oesophagus/label masks modify/human_oesophagus_06.tif,human oesophagus/vague areas/mask binary/human_oesophagus_06.png
+human_pancreas_38,human pancreas,human pancreas/tissue images/human_pancreas_38.png,human pancreas/label masks modify/human_pancreas_38.tif,human pancreas/vague areas/mask binary/human_pancreas_38.png
+human_peritoneum_4,human peritoneum,human peritoneum/tissue images/human_peritoneum_4.png,human peritoneum/label masks modify/human_peritoneum_4.tif,human peritoneum/vague areas/mask binary/human_peritoneum_4.png
+human_placenta_03,human placenta,human placenta/tissue images/human_placenta_03.png,human placenta/label masks modify/human_placenta_03.tif,human placenta/vague areas/mask binary/human_placenta_03.png
+human_pylorus_1,human pylorus,human pylorus/tissue images/human_pylorus_1.png,human pylorus/label masks modify/human_pylorus_1.tif,human pylorus/vague areas/mask binary/human_pylorus_1.png
+human_rectum_10,human rectum,human rectum/tissue images/human_rectum_10.png,human rectum/label masks modify/human_rectum_10.tif,human rectum/vague areas/mask binary/human_rectum_10.png
+human_salivory_14,human salivory gland,human salivory gland/tissue images/human_salivory_14.png,human salivory gland/label masks modify/human_salivory_14.tif,human salivory gland/vague areas/mask binary/human_salivory_14.png
+human_spleen_15,human spleen,human spleen/tissue images/human_spleen_15.png,human spleen/label masks modify/human_spleen_15.tif,human spleen/vague areas/mask binary/human_spleen_15.png
+human_testis_6,human testis,human testis/tissue images/human_testis_6.png,human testis/label masks modify/human_testis_6.tif,human testis/vague areas/mask binary/human_testis_6.png
+human_tongue_39,human tongue,human tongue/tissue images/human_tongue_39.png,human tongue/label masks modify/human_tongue_39.tif,human tongue/vague areas/mask binary/human_tongue_39.png
+human_tonsile_1,human tonsile,human tonsile/tissue images/human_tonsile_1.png,human tonsile/label masks modify/human_tonsile_1.tif,human tonsile/vague areas/mask binary/human_tonsile_1.png
+human_umbilical_cord_10,human umbilical cord,human umbilical cord/tissue images/human_umbilical_cord_10.png,human umbilical cord/label masks modify/human_umbilical_cord_10.tif,human umbilical cord/vague areas/mask binary/human_umbilical_cord_10.png
+mouse_subscapula_13,mouse fat (white and brown)_subscapula,mouse fat (white and brown)_subscapula/tissue images/mouse_subscapula_13.png,mouse fat (white and brown)_subscapula/label masks modify/mouse_subscapula_13.tif,mouse fat (white and brown)_subscapula/vague areas/mask binary/mouse_subscapula_13.png
+mouse_femur_06,mouse femur,mouse femur/tissue images/mouse_femur_06.png,mouse femur/label masks modify/mouse_femur_06.tif,mouse femur/vague areas/mask binary/mouse_femur_06.png
+mouse_heart_21,mouse heart,mouse heart/tissue images/mouse_heart_21.png,mouse heart/label masks modify/mouse_heart_21.tif,mouse heart/vague areas/mask binary/mouse_heart_21.png
+mouse_kidney_35,mouse kidney,mouse kidney/tissue images/mouse_kidney_35.png,mouse kidney/label masks modify/mouse_kidney_35.tif,mouse kidney/vague areas/mask binary/mouse_kidney_35.png
+mouse_liver_27,mouse liver,mouse liver/tissue images/mouse_liver_27.png,mouse liver/label masks modify/mouse_liver_27.tif,mouse liver/vague areas/mask binary/mouse_liver_27.png
+mouse_muscle_tibia_08,mouse muscle_tibia,mouse muscle_tibia/tissue images/mouse_muscle_tibia_08.png,mouse muscle_tibia/label masks modify/mouse_muscle_tibia_08.tif,mouse muscle_tibia/vague areas/mask binary/mouse_muscle_tibia_08.png
+mouse_spleen_04,mouse spleen,mouse spleen/tissue images/mouse_spleen_04.png,mouse spleen/label masks modify/mouse_spleen_04.tif,mouse spleen/vague areas/mask binary/mouse_spleen_04.png
+mouse_thymus_05,mouse thymus,mouse thymus/tissue images/mouse_thymus_05.png,mouse thymus/label masks modify/mouse_thymus_05.tif,mouse thymus/vague areas/mask binary/mouse_thymus_05.png

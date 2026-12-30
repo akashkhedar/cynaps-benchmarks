@@ -1,0 +1,527 @@
+{
+  "task": "segmentation",
+  "sample_count": 31,
+  "metrics": {
+    "baseline": {
+      "dice": 0.5884553604445634,
+      "iou": 0.4423333325292695,
+      "instance_f1": 0.48171440776486585,
+      "panoptic_quality": 0.3589423839690737,
+      "mean_absolute_count_error": 26.612903225806452,
+      "dice_delta": 0.0,
+      "dice_delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "iou_delta": 0.0,
+      "iou_delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "instance_f1_delta": 0.0,
+      "instance_f1_delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "panoptic_quality_delta": 0.0,
+      "panoptic_quality_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "hematoxylin_low": {
+      "dice": 0.5949853968578033,
+      "iou": 0.44579809712881213,
+      "instance_f1": 0.5176872519090834,
+      "panoptic_quality": 0.3826289658656083,
+      "mean_absolute_count_error": 26.0,
+      "dice_delta": 0.006530036413239758,
+      "dice_delta_ci95": [
+        -0.014046385641808786,
+        0.02468496201062868
+      ],
+      "iou_delta": 0.0034647645995426134,
+      "iou_delta_ci95": [
+        -0.01655417831122909,
+        0.020400119607170607
+      ],
+      "instance_f1_delta": 0.03597284414421741,
+      "instance_f1_delta_ci95": [
+        0.002154355572809136,
+        0.08809148872127598
+      ],
+      "panoptic_quality_delta": 0.023686581896534588,
+      "panoptic_quality_delta_ci95": [
+        0.004654287849882871,
+        0.05191739394454187
+      ]
+    },
+    "hematoxylin_high": {
+      "dice": 0.5565749295231548,
+      "iou": 0.41441567189549405,
+      "instance_f1": 0.4597555918996325,
+      "panoptic_quality": 0.34047953756852134,
+      "mean_absolute_count_error": 27.838709677419356,
+      "dice_delta": -0.03188043092140855,
+      "dice_delta_ci95": [
+        -0.04987261045974651,
+        -0.015446654461480873
+      ],
+      "iou_delta": -0.02791766063377546,
+      "iou_delta_ci95": [
+        -0.04369358304155908,
+        -0.013011356681752418
+      ],
+      "instance_f1_delta": -0.021958815865233402,
+      "instance_f1_delta_ci95": [
+        -0.045093421547995234,
+        0.0002354171153551075
+      ],
+      "panoptic_quality_delta": -0.018462846400552336,
+      "panoptic_quality_delta_ci95": [
+        -0.034809281050696105,
+        -0.003130671455029008
+      ]
+    },
+    "eosin_low": {
+      "dice": 0.5698452836957967,
+      "iou": 0.42593490944582973,
+      "instance_f1": 0.47187653838617016,
+      "panoptic_quality": 0.3514001203091207,
+      "mean_absolute_count_error": 27.677419354838708,
+      "dice_delta": -0.01861007674876687,
+      "dice_delta_ci95": [
+        -0.03599707267191614,
+        -0.005030172182827883
+      ],
+      "iou_delta": -0.01639842308343969,
+      "iou_delta_ci95": [
+        -0.03214020094146789,
+        -0.004712028156838609
+      ],
+      "instance_f1_delta": -0.009837869378695662,
+      "instance_f1_delta_ci95": [
+        -0.018289049787185582,
+        -0.002194934172723324
+      ],
+      "panoptic_quality_delta": -0.007542263659953013,
+      "panoptic_quality_delta_ci95": [
+        -0.01367379658713,
+        -0.001990046769888288
+      ]
+    },
+    "eosin_high": {
+      "dice": 0.5893469901449296,
+      "iou": 0.4431191453021835,
+      "instance_f1": 0.48681855167268884,
+      "panoptic_quality": 0.3620856462928708,
+      "mean_absolute_count_error": 26.0,
+      "dice_delta": 0.0008916297003661714,
+      "dice_delta_ci95": [
+        -0.012004738268554364,
+        0.010433175954635074
+      ],
+      "iou_delta": 0.0007858127729140575,
+      "iou_delta_ci95": [
+        -0.013886948452598472,
+        0.010535772382937441
+      ],
+      "instance_f1_delta": 0.0051041439078229585,
+      "instance_f1_delta_ci95": [
+        -0.00170994442121078,
+        0.012618177796632248
+      ],
+      "panoptic_quality_delta": 0.0031432623237972164,
+      "panoptic_quality_delta_ci95": [
+        -0.001998392604138231,
+        0.00818200624704479
+      ]
+    },
+    "blur": {
+      "dice": 0.634797271657027,
+      "iou": 0.48670788079209415,
+      "instance_f1": 0.5552804267308855,
+      "panoptic_quality": 0.40970579942183205,
+      "mean_absolute_count_error": 22.967741935483872,
+      "dice_delta": 0.046341911212463505,
+      "dice_delta_ci95": [
+        0.004667525267980551,
+        0.08472033660059658
+      ],
+      "iou_delta": 0.044374548262824554,
+      "iou_delta_ci95": [
+        0.006576638378777359,
+        0.08230998427914443
+      ],
+      "instance_f1_delta": 0.07356601896601973,
+      "instance_f1_delta_ci95": [
+        0.03523924793352593,
+        0.11045322997564945
+      ],
+      "panoptic_quality_delta": 0.0507634154527584,
+      "panoptic_quality_delta_ci95": [
+        0.02502134928588771,
+        0.07618173722973107
+      ]
+    },
+    "half_resolution": {
+      "dice": 0.6211750641283493,
+      "iou": 0.4740376119878956,
+      "instance_f1": 0.5366925377983592,
+      "panoptic_quality": 0.3998761590141434,
+      "mean_absolute_count_error": 23.516129032258064,
+      "dice_delta": 0.03271970368378583,
+      "dice_delta_ci95": [
+        -0.0028129570488124324,
+        0.05990119816965947
+      ],
+      "iou_delta": 0.031704279458626146,
+      "iou_delta_ci95": [
+        -0.0027126460063573005,
+        0.05913189323527251
+      ],
+      "instance_f1_delta": 0.054978130033493305,
+      "instance_f1_delta_ci95": [
+        0.03361250984865191,
+        0.08066637311546791
+      ],
+      "panoptic_quality_delta": 0.04093377504506984,
+      "panoptic_quality_delta_ci95": [
+        0.026341901334530314,
+        0.05793582023663036
+      ]
+    },
+    "jpeg50": {
+      "dice": 0.6282380464828416,
+      "iou": 0.47539321358112685,
+      "instance_f1": 0.5433188499259808,
+      "panoptic_quality": 0.39610156161035504,
+      "mean_absolute_count_error": 22.29032258064516,
+      "dice_delta": 0.03978268603827824,
+      "dice_delta_ci95": [
+        0.010182029588780436,
+        0.06860184395979166
+      ],
+      "iou_delta": 0.03305988105185724,
+      "iou_delta_ci95": [
+        0.004507101096775652,
+        0.060713165462968566
+      ],
+      "instance_f1_delta": 0.061604442161114846,
+      "instance_f1_delta_ci95": [
+        0.015121076976582186,
+        0.11292030228566986
+      ],
+      "panoptic_quality_delta": 0.0371591776412814,
+      "panoptic_quality_delta_ci95": [
+        0.004727315521519238,
+        0.0694019138966354
+      ]
+    }
+  },
+  "failure_examples": [
+    {
+      "id": "human_melanoma_11",
+      "condition": "hematoxylin_low",
+      "drop": 0.0646304421818415,
+      "file": "hematoxylin_low_1.png"
+    },
+    {
+      "id": "mouse_liver_27",
+      "condition": "hematoxylin_low",
+      "drop": 0.0148649185796908,
+      "file": "hematoxylin_low_2.png"
+    },
+    {
+      "id": "human_bladder_11",
+      "condition": "hematoxylin_low",
+      "drop": 0.010581413640962767,
+      "file": "hematoxylin_low_3.png"
+    },
+    {
+      "id": "mouse_kidney_35",
+      "condition": "hematoxylin_high",
+      "drop": 0.15264448771057926,
+      "file": "hematoxylin_high_1.png"
+    },
+    {
+      "id": "human_cerebellum_9",
+      "condition": "hematoxylin_high",
+      "drop": 0.11775401638997063,
+      "file": "hematoxylin_high_2.png"
+    },
+    {
+      "id": "human_kidney_04",
+      "condition": "hematoxylin_high",
+      "drop": 0.07810836796971965,
+      "file": "hematoxylin_high_3.png"
+    },
+    {
+      "id": "human_liver_09",
+      "condition": "eosin_low",
+      "drop": 0.06619606688207907,
+      "file": "eosin_low_1.png"
+    },
+    {
+      "id": "human_kidney_04",
+      "condition": "eosin_low",
+      "drop": 0.04570766289192679,
+      "file": "eosin_low_2.png"
+    },
+    {
+      "id": "human_cardia_1",
+      "condition": "eosin_low",
+      "drop": 0.03368680849005862,
+      "file": "eosin_low_3.png"
+    },
+    {
+      "id": "mouse_kidney_35",
+      "condition": "eosin_high",
+      "drop": 0.04343818783250869,
+      "file": "eosin_high_1.png"
+    },
+    {
+      "id": "human_cardia_1",
+      "condition": "eosin_high",
+      "drop": 0.007009787728649408,
+      "file": "eosin_high_2.png"
+    },
+    {
+      "id": "human_brain_10",
+      "condition": "eosin_high",
+      "drop": 0.006877871051486073,
+      "file": "eosin_high_3.png"
+    },
+    {
+      "id": "human_lung_10",
+      "condition": "jpeg50",
+      "drop": 0.1671615601032208,
+      "file": "jpeg50_1.png"
+    },
+    {
+      "id": "mouse_liver_27",
+      "condition": "jpeg50",
+      "drop": 0.11552077119077903,
+      "file": "jpeg50_2.png"
+    },
+    {
+      "id": "human_placenta_03",
+      "condition": "jpeg50",
+      "drop": 0.09373182011307768,
+      "file": "jpeg50_3.png"
+    },
+    {
+      "id": "human_melanoma_11",
+      "condition": "blur",
+      "drop": 0.13680424788492007,
+      "file": "blur_1.png"
+    },
+    {
+      "id": "human_placenta_03",
+      "condition": "blur",
+      "drop": 0.06885691280243977,
+      "file": "blur_2.png"
+    },
+    {
+      "id": "human_tonsile_1",
+      "condition": "blur",
+      "drop": 0.04599477426972498,
+      "file": "blur_3.png"
+    },
+    {
+      "id": "human_placenta_03",
+      "condition": "half_resolution",
+      "drop": 0.03236707575958725,
+      "file": "half_resolution_1.png"
+    },
+    {
+      "id": "human_melanoma_11",
+      "condition": "half_resolution",
+      "drop": 0.014577504629742555,
+      "file": "half_resolution_2.png"
+    },
+    {
+      "id": "human_tonsile_1",
+      "condition": "half_resolution",
+      "drop": 0.007063757180415131,
+      "file": "half_resolution_3.png"
+    }
+  ],
+  "provenance": {
+    "dataset": "manifest.csv",
+    "dataset_sha256": "889b30b9074420294ea558fc06e0a32c1db6703cee803ade2809b66acc423209",
+    "model_sha256": {
+      "config.json": "47531372d6436172c94be44882c4c74f8c8edeb4843dba47a89a7782673daccd",
+      "thresholds.json": "05a10c871bb32735e86a1ed2ff5c756e7d207beb1142b6d3c470198b41e93fa6",
+      "weights_best.h5": "ce23a21f09511132c51e2c7b077054355b6b0c1cbece61066dd280054ee7178f"
+    },
+    "limit": 0,
+    "seed": 42,
+    "device": "cpu",
+    "versions": {
+      "numpy": "1.26.4",
+      "Pillow": "11.1.0",
+      "scikit-image": "0.24.0",
+      "scipy": "1.13.1",
+      "tensorflow": "2.15.1",
+      "stardist": "0.9.1"
+    },
+    "case_files_sha256": {
+      "human_bladder_11": {
+        "image": "478023db587427673a8a269b4f996f09e98419e36faba0e1e13f3010d84ba8c9",
+        "mask": "b97d2049380ef1802fb0490ee2043213494eac8ebf6d060780d6fd34bf86af47",
+        "ignore": "e85053c5de1b9d74f166ee30e81b2e0cb85bf8b55c2e91f237b7608c238b0baf"
+      },
+      "human_brain_10": {
+        "image": "665cf2987ca22b037296b3bfacd14a79f30af94c3830405ce1c50e509d9435bc",
+        "mask": "476608c48dbd4ec351a621a04e460d29ef14e3f84ba9f1a171022d7a59c55554",
+        "ignore": "10a1a81af1b150366cda9fb563fe774b4020625f93d294b5b4d38982de907757"
+      },
+      "human_cardia_1": {
+        "image": "ebd85012468b3e63d44fc852b49fdb6d054d0c4091a38d78ea2479e7a60dc8b0",
+        "mask": "7b8eaac21d847f96885d58d791279d81860ea888a1ebb3fec0f5d4156d2084e5",
+        "ignore": "a302c2cdc5f744bd95d333d1e5cded37c45a1a9790484bef11bc88fbcffd04f9"
+      },
+      "human_cerebellum_9": {
+        "image": "17ee1419f8b21cb88611ffe315b5129d1415cffeec511af1adabe24bed69ed29",
+        "mask": "176b84c47bb6691af3d7e597cb714656bac172b58015e3ce40a1a218103deea1",
+        "ignore": "a75a5e9e193e08ee0b107542da44df206bcbe16bce3af2ec079088c67d04cf03"
+      },
+      "human_epiglottis_2": {
+        "image": "c7a6854a72b8b67fb478acb70a733ff2fbe8524e21fee4104d2e23d087c7ee6a",
+        "mask": "423c09c7fc8ebcc218c1351e7e5d6ce101d0967b66aca610211db79ab341575e",
+        "ignore": "807546c939ce5a26a3af17a4f156c400abeeb6e6c44ea9d65d4bb6845af8a8b1"
+      },
+      "human_jejunum_04": {
+        "image": "2b0dfcce8343d804f7853ab7d3278d6a4c2d416082bcceaa0d34fed297553586",
+        "mask": "cfd31bb5cea58a5564b1b6506ecc40b428785f4b90c38fc71c407e04a1d6d04b",
+        "ignore": "7ee2c48782f1e6a46f737f1b721abf0ac3b940994d5985e84f455d59f30eac3e"
+      },
+      "human_kidney_04": {
+        "image": "edbd56102fb4f421c5814e449f35e0f8f9a80759b1427ae2ff6f55c29007803b",
+        "mask": "34953956ea70b213793d87d19a3038a6b429d0ac572e860c63c9e753e9a2ad83",
+        "ignore": "699a204e8bf2a6a16cdeac9a652552142f24c656dcdbee56e5227e16b6560a23"
+      },
+      "human_liver_09": {
+        "image": "36aa62935470a0b45ba53ebcdc5d4cf70d788df134ab965415ee3a3baabe542c",
+        "mask": "b6d934ca7e69e3f1c3bd55967cf954909487ae5e792dc7dca682a5ae6cde5bc9",
+        "ignore": "e4b309d43947c0260f59f03eb7c3efa719c9ce249372216c9e2ea83e642ef08a"
+      },
+      "human_lung_10": {
+        "image": "f7278f289986e01a6b64118b90c8d7c2418ff2bf1d053d657bf5e6af5da0b390",
+        "mask": "7f2140b44b9d2a12fb7bd802dd47e5b97e565d5ad8ccf57a08ef0573935b9d44",
+        "ignore": "cc5d654c29e5e56723b0b26c7508279eed36c82187532bb4cccc4544dddd808f"
+      },
+      "human_melanoma_11": {
+        "image": "b587e77347e9064a27a00c960962320ce2488b5587a6a0cbde12249821e84e90",
+        "mask": "14afeeacbf085550f2c0809cba2d8eafa7078789fcdb7d32b0988a4f374236b6",
+        "ignore": "c934ef5225d801f5c690c5fafe2d30d5f822e8cf193cd06baff305863a4d9c02"
+      },
+      "human_muscle_9": {
+        "image": "73def2d4b1772873cabbee2256a33305774094a6ab83a59e74da545d27807607",
+        "mask": "848b96d6d4ef49521617bbcc42027feb965073079209765c6dfa04131a0979e5",
+        "ignore": "c429f83977547a049a89cafb113e7e0dfc91710bfe49e830540e3c107b3c29af"
+      },
+      "human_oesophagus_06": {
+        "image": "6f3367f4b932c78aef6efc917062101b1bde3f8c8e031135ee4227e4c982be5e",
+        "mask": "16e345ca0d7e11a55f095b1452800b83c12c04605210942bf83bc5ae13fd175e",
+        "ignore": "9c66f35593d5a07c3322f9213dae0817ff1e131459954546d39903d94aed6bf1"
+      },
+      "human_pancreas_38": {
+        "image": "45cd302386bebd206f7ebd34330e274543ae52d0016b900bb615a3953bc2fa51",
+        "mask": "8a4335cfe3306d8e4a403a6e8511508d849ea56a9b3cffc94745c235ef05df25",
+        "ignore": "18591877b3416667833f04ee7380fb2ae7eaed0765327f1d224c47dba9d60275"
+      },
+      "human_peritoneum_4": {
+        "image": "be249971b965edb36e66f37cd00b49a8c73735c29181d46ccc2e018efc8e15c8",
+        "mask": "e1fa69f5b7288fd3dd8821c8566323c2e937c61b070083834e5fbfc7b6d826bd",
+        "ignore": "6d7b4d37d1d2f35a4295400c742a6a16d7580586deb7913c4d87a6538281c53c"
+      },
+      "human_placenta_03": {
+        "image": "296d1096a50183565f59f5c41b42d21e8e7550b3667aa08875364974ef623292",
+        "mask": "cf955800dd7d70bd8a56c008b7985e46e92d55e58ccc5792855b1289ffe062c3",
+        "ignore": "5a826caed35aa82037b01ca410e4b7273df1f6109faa366da51d66fda05ba6fb"
+      },
+      "human_pylorus_1": {
+        "image": "774e6eb9122ff2b95897990856b3afe6aedec025c7281c33bc675d19c4c406a7",
+        "mask": "f67513a18748312b75dfb71fe65a0fa0c431ab17f8efb21bfb664767e2f0bd62",
+        "ignore": "f74f4c29b21c868d41c1ab3107492bdde1934371c1adb7a6ba13b88a624a3ee0"
+      },
+      "human_rectum_10": {
+        "image": "2a34bf22301f9c39bc31bde3cfd3dc7ec1d3ac7d939cca83c590c86ae58e0dfd",
+        "mask": "249f01a701d9ff387e8e754f8e92182b4463e4b361f2a47c344e3084f21b5818",
+        "ignore": "12e56b7382f38bd8e470766e1639884b2ab0d84ce9be005a9d2b13a7791fbc31"
+      },
+      "human_salivory_14": {
+        "image": "9a61089ab58d873a054835956c354482df4997de6f8ebcd19c432d8256bb7d12",
+        "mask": "b5e58d27834e0cc33dfc914125c4500c9b548338b6a4c36b433a225d5bd8ab8d",
+        "ignore": "bc089f1600fb1e02b919cbdc0383185ad385c8fb1db3f52d09deef48bb989665"
+      },
+      "human_spleen_15": {
+        "image": "f79d2a1e36ecf213db32b405375d5752d121ddee49f54dca7c8bbefe2cb90f9c",
+        "mask": "b08e5e0f1858aaedcd04c3ed3688ce294d76a5e46ac261dfaca4f7a0a9219809",
+        "ignore": "5023ff2b52ae09db06cb36af437aa9a35e67a25d12aeb48b5514758b15120b09"
+      },
+      "human_testis_6": {
+        "image": "3a58a5f13750b81fdebfc9e7f30445c1b3ac79120ce88c0b40d476faa0f470e1",
+        "mask": "973f99655383c698661b18b7b977775da7ff46210f4d14b47b9bddd2e3096415",
+        "ignore": "11f036d744e7d7cccb456bb90b61e2375af9cd52ef39b8f7322221cc7867558a"
+      },
+      "human_tongue_39": {
+        "image": "bd56aac952016d5c84e343b14a6dceb59fd59a7d5eca9c8cd255a86e3b9666cc",
+        "mask": "010fe4f852ebd390b24a4963eb258f7dad30364116e4b2123de3f5bcaaa3fdf7",
+        "ignore": "3001afb13ec91cbbfd3e75a81cf2c95aa9c5904cda66f7da02ad2fd983c09397"
+      },
+      "human_tonsile_1": {
+        "image": "58682ee91ff617af419c09b0957d32e160e9036f7ee13bb40227687ee189e3ce",
+        "mask": "a09eaf1b2d0b5b787679ab21cb8a576fdcfa8b413f492acc11c65eb413634118",
+        "ignore": "706876ecbeaa863a497160f0e7bfbbf47d75942cbc04ba87d2e171be8ec0c917"
+      },
+      "human_umbilical_cord_10": {
+        "image": "afa77395ce2e70e95a265ecb2462f5dfb693792094af6dfea0d5de7d8f9d69ba",
+        "mask": "af68a420d5a528b428db478fca7e262e030e9ae0b67055fae316312a748c8c25",
+        "ignore": "05aba763aeea20c16209d4b2d6c7e8df2773b21ddb69d7ad2e40e707807f7bb0"
+      },
+      "mouse_subscapula_13": {
+        "image": "cc3edadab8e46ff3c6748b7e99349803c2816be52c7dd428f95e1d8ac89b72c0",
+        "mask": "2cf16464d02e90a54f3bf116cc7f43b96cc6d18703001dc6c5886630ebb7a56c",
+        "ignore": "db69e73a528f59db1d282926cc4fcff463eaca857287ceb48f98dc976b3d8927"
+      },
+      "mouse_femur_06": {
+        "image": "06741f79ab5216d270a0fcdabaca4f9e66f5c5b4774a451a57f88311338621a7",
+        "mask": "a10450e8bd6e4a0c889f72fc9d0443725fe6472e631fd52b9f660969aae8b30f",
+        "ignore": "c5df4b7b1a8c083120ee6cdbfa94b59678f2f15a1e2c790ec26192a78caf8a6c"
+      },
+      "mouse_heart_21": {
+        "image": "23ed278e4e7678e589f6fe7155215afa7798e9e1c46eb238fcc416867cc6d8e8",
+        "mask": "031af4349d8cb24da69cf275c6ce76c5ba8ed37f2e2a838cf80be21633607af4",
+        "ignore": "b8d02eca9d34c1ad15b3b9705c251ce3479cc6b8883f08f827cb247bd067d198"
+      },
+      "mouse_kidney_35": {
+        "image": "2e020f48f1be6b962df0a0cd94f7d450212310fe8635aadefe7df272fb90491c",
+        "mask": "14558a7ded51d97116a31a02343a98b2e1dc26e18d1e8e84ef6efead0ae0d7b9",
+        "ignore": "ea65f046d297eb69da14b5c8432367dd86a5f1fdf88e73837e670ebb64d076ba"
+      },
+      "mouse_liver_27": {
+        "image": "b83e1c9a72043ae8f793bdb3652bbe721ea8171760f328afc7982ddb7def68fc",
+        "mask": "e89220471e62056afa1b522a08dbc779fc36e1bfc7f93cc99b15e5cb74a19ada",
+        "ignore": "36e17e76ae33c791b759190a35529059650d6e578b01064af72a8820dabcfd4f"
+      },
+      "mouse_muscle_tibia_08": {
+        "image": "afd37fc7a00ec19cd838b0b167aa96e76418380d75320e968af5471568111bb5",
+        "mask": "4894ef1e12f8b0a8c80a474befbb3586909ab1886a026a2baedd02ff89b60047",
+        "ignore": "f542797db8b0c7ccd8125cd623df031da4883a42110ae8283e9ba9003feb35b3"
+      },
+      "mouse_spleen_04": {
+        "image": "a658af8d000ff362eee14da5f72436e58f5aafd23e75427efff5f9466fbc5968",
+        "mask": "88dd58822f045034e74fc7ebc804e666a247647facb5db7ae59020470f0bc78e",
+        "ignore": "1e975c3b29c1f0df79baf48a69b353ec52cd6fd4c3402e9eee0e3613ef732397"
+      },
+      "mouse_thymus_05": {
+        "image": "5b00c0e4557cda771f56f5da2328d09b511318abd03472a2f2bc72235413b6ad",
+        "mask": "25526b352713d3eb97d46027c36b8c8990c25fa928e682aa073bb2070aef2ba4",
+        "ignore": "04f79ec08743bcf3c27f6b73d8a916037d716a9d78c00323580f9f62223ca215"
+      }
+    }
+  }
+}

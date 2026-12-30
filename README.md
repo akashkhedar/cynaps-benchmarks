@@ -6,6 +6,7 @@ Independent retrospective evaluation of AI models using public multi-reader and 
 | --- | --- | --- | --- |
 | Chest X-ray AI | VinDr-CXR, 15,000 scans and three independent reads per scan | Matched preprocessing paths yielded probability correlation 0.746 across 600 pairs despite near-identical pixel correlation. | [Read the audit](01_vindr_cxr/docs/vindr_cxr_multi_reader_audit.md) |
 | Speech AI | speechocean762, 5,000 clips with five independent expert ratings | 257 of 2,116 exact transcripts failed at least one expert quality threshold; 57 of 430 initially exact transcripts regressed after simulated telephony. | [Read the audit](02_speechocean762/docs/speechocean762_voice_eval_audit.md) |
+| Digital pathology | PathMNIST (7,180 test patches), NuInsSeg (31 organ-balanced patches) | Half-resolution resampling reduced classification accuracy from 91.27% to 39.86%; nuclei segmentation showed task-specific shifts. | [Read the technical report](03_digital_pathology/docs/Cynaps_Digital_Pathology_Robustness_Benchmark.pdf) |
 
 ## Setup
 
@@ -85,3 +86,7 @@ Both studies are retrospective audits of existing human annotations. Cynaps did 
 
 [Cynaps](https://cynaps.xyz)
 
+
+## 3. Digital pathology
+
+See the [reproducible pathology benchmark](03_digital_pathology/README.md) for public datasets, frozen models, paired stress tests, archived measurements and setup instructions.
